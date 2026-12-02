@@ -19,32 +19,32 @@ You can't improve AI-written outreach you don't measure. "The client sent it" do
 ## How it works
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart LR
-    G[Gmail API<br/>users.watch on SENT] --> PS[Google Cloud Pub/Sub] --> W[Webhook]
-    NL["Nightly Outreach<br/>Ledger<br/>Gmail API sweep"] --> S
-    W --> S[Real sends]
-    D[AI drafts<br/>per suggestion round] --> P[Round pairing]
+    G["Spot each<br/>send<br/>(Gmail)"] --> S["Real sends"]
+    NL["Nightly<br/>catch-up<br/>sweep"] --> S
+    D["AI drafts<br/>for each<br/>round"] --> P["Match send<br/>to its draft"]
     S --> P
-    P --> N[Normalise text]
-    N --> M["Per-pair metrics<br/>kept % / added % /<br/>class"]
-    S --> T[Time to send<br/>gap within a sitting]
-    M --> A[Period aggregates]
+    P --> N["Clean up<br/>both texts"]
+    N --> M["Measure<br/>words kept<br/>and added"]
+    S --> T["Time spent<br/>writing"]
+    M --> A["Totals per<br/>period"]
     T --> A
-    A --> V["Month-to-date<br/>verdict<br/>progressing /<br/>stalling"]
-    M --> SL[Send report<br/>to Slack]
-    M --> L["Claude Sonnet<br/>proposes<br/>candidate rules"]
-    L --> B{Bias check<br/>last 10-20 sends}
-    B -- passes --> R[("Rule store + change<br/>log<br/>Supabase Postgres in<br/>prod, SQLite here")]
-    B -- fails --> X["Rejected, with<br/>reason"]
-    R -. revert .-> R
+    A --> V["Verdict:<br/>progressing<br/>or stalling"]
+    M --> SL["Post report<br/>(Slack)"]
+    M --> L["Suggest new<br/>rules<br/>(Claude)"]
+    L --> B{"Fits the<br/>last 10-20<br/>sends?"}
+    B -->|"yes"| R[("Save rule,<br/>log change<br/>(Supabase)")]
+    B -->|"no"| X["Reject, with<br/>the reason"]
+    R -.->|"undo"| R
 ```
 
-0. **Detect sends.** Gmail `users.watch` on the SENT label publishes to Google Cloud Pub/Sub, which pushes to a webhook; the webhook reads the new messages through the Gmail API. A nightly Outreach Ledger sweep over the Gmail API catches anything the push missed.
-1. **Pair.** A send belongs to the round it falls in: the earliest initial outreach on or after the suggestion date and before the contact's next suggestion. Inside that round, the draft is the newest one written on or before the send.
-2. **Normalise and measure.** Both sides are cleaned the same way, then compared word by word. Kept % uses the draft as the denominator (adding a paragraph does not count against the draft). Added % uses the send.
-3. **Aggregate.** Four measures per window: compose time, draft used, client-added words, reach rate. A measure is *progressing* if it is better than last month by any amount, *stalling* otherwise. The overall verdict is the majority; a tie is broken by whether the stalling measures are still inside their KPI.
-4. **Report.** Each send's metrics and rule decisions are posted to Slack.
-5. **Learn carefully.** Claude Sonnet proposes up to a few rules from one pair. Each rule is judged, email by email, against the sender's recent sends; the code counts the verdicts. Contact-specific edits are never generalised. At most two rules change per email.
+0. **Spot each send.** Gmail alerts the system (through Google Cloud Pub/Sub) the moment the sender sends an email, and the system reads the new message. A **nightly catch-up sweep** of Gmail picks up anything the alert missed.
+1. **Match send to its draft.** A send belongs to the round it falls in: the earliest first outreach on or after the suggestion date and before the contact's next suggestion. Inside that round, the draft is the newest one written on or before the send.
+2. **Clean up both texts, then measure words kept and added.** Both sides are cleaned the same way, then compared word by word. Kept % is measured against the draft (adding a paragraph does not count against the draft). Added % is measured against the send.
+3. **Totals per period and the verdict.** Four measures per period: time spent writing, draft used, words the sender added, reach rate. A measure is *progressing* if it is better than last month by any amount, *stalling* otherwise. The overall verdict is the majority; a tie is broken by whether the stalling measures are still inside their target.
+4. **Post report.** Each send's measures and rule decisions are posted to Slack.
+5. **Suggest new rules, then check them.** Claude suggests up to a few rules from one send. Each rule is judged, email by email, against the sender's recent sends; the code counts the verdicts. Edits specific to one contact are never turned into rules. At most two rules change per email, and each change can be undone.
 
 More in [docs/architecture.md](docs/architecture.md).
 
