@@ -1,0 +1,785 @@
+[
+ {
+  "send_id": "s-0084",
+  "sender_id": "sender-a",
+  "contact_id": "c-093",
+  "sent_at": "2026-07-14T15:02:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Cheyenne",
+  "body": "Hey Cheyenne,\n\nIt has been a while since the explainer video back in 2021. Hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0001",
+  "sender_id": "sender-a",
+  "contact_id": "c-001",
+  "sent_at": "2026-08-17T14:10:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Mario",
+  "body": "Hey Mario,\n\nSaw the news about Curtis Studio. congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0003",
+  "sender_id": "sender-a",
+  "contact_id": "c-002",
+  "sent_at": "2026-08-17T14:21:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Charles",
+  "body": "Hey Charles,\n\nIt has been a while since the explainer video back in 2021. Hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0005",
+  "sender_id": "sender-a",
+  "contact_id": "c-003",
+  "sent_at": "2026-08-18T14:01:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Brian",
+  "body": "Hey Brian,\n\nSaw the news about Johnson Studio. congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0006",
+  "sender_id": "sender-a",
+  "contact_id": "c-004",
+  "sent_at": "2026-08-18T14:07:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Ryan",
+  "body": "Hey Ryan,\n\nSaw the news about Davis Group.\n\nWe have been doing a lot of short-form work lately.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0007",
+  "sender_id": "sender-a",
+  "contact_id": "c-005",
+  "sent_at": "2026-08-19T14:11:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Roger",
+  "body": "Hey Roger,\n\nIt has been a while since the holiday spot back in 2021.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0008",
+  "sender_id": "sender-a",
+  "contact_id": "c-006",
+  "sent_at": "2026-08-19T14:17:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Jeffrey",
+  "body": "Hey Jeffrey,\n\nI was thinking about the explainer video we did together in 2021. Still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0009",
+  "sender_id": "sender-a",
+  "contact_id": "c-007",
+  "sent_at": "2026-08-20T14:02:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Barbara",
+  "body": "Hey Barbara,\n\nI was thinking about the product demo series we did together in 2021.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0010",
+  "sender_id": "sender-a",
+  "contact_id": "c-008",
+  "sent_at": "2026-08-20T14:07:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Brandon",
+  "body": "Hey Brandon,\n\nIt has been a while since the product demo series back in 2022. Hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Brandon Garrison <brandon.garrison@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0011",
+  "sender_id": "sender-a",
+  "contact_id": "c-009",
+  "sent_at": "2026-08-21T14:02:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Drew",
+  "body": "Hey Drew,\n\nI was thinking about the social cutdowns we did together in 2021. Still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0012",
+  "sender_id": "sender-a",
+  "contact_id": "c-010",
+  "sent_at": "2026-08-21T14:13:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Lisa",
+  "body": "Hey Lisa,\n\nIt has been a while since the brand refresh back in 2021. Hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0013",
+  "sender_id": "sender-a",
+  "contact_id": "c-011",
+  "sent_at": "2026-08-24T14:04:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Danielle",
+  "body": "Hey Danielle,\n\nSaw the news about Kelley Labs.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0014",
+  "sender_id": "sender-a",
+  "contact_id": "c-012",
+  "sent_at": "2026-08-24T14:15:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Bryan",
+  "body": "Hey Bryan,\n\nIt has been a while since the holiday spot back in 2022. Hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Bryan Brown <bryan.brown@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0015",
+  "sender_id": "sender-a",
+  "contact_id": "c-013",
+  "sent_at": "2026-08-25T14:19:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Erin",
+  "body": "Hey Erin,\n\nIt has been a while since the explainer video back in 2021. Hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0017",
+  "sender_id": "sender-a",
+  "contact_id": "c-014",
+  "sent_at": "2026-08-25T14:31:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Brenda",
+  "body": "Hey Brenda,\n\nI was thinking about the social cutdowns we did together in 2021. Still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0018",
+  "sender_id": "sender-a",
+  "contact_id": "c-016",
+  "sent_at": "2026-08-26T14:06:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Autumn",
+  "body": "Hey Autumn,\n\nIt has been a while since the launch event recap back in 2023. Hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0019",
+  "sender_id": "sender-a",
+  "contact_id": "c-017",
+  "sent_at": "2026-08-27T14:06:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Jessica",
+  "body": "Hey Jessica,\n\nI was thinking about the spring launch film we did together in 2021. Still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0020",
+  "sender_id": "sender-a",
+  "contact_id": "c-018",
+  "sent_at": "2026-08-27T14:16:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, David",
+  "body": "Hey David,\n\nIt has been a while since the product demo series back in 2021. Hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0021",
+  "sender_id": "sender-a",
+  "contact_id": "c-020",
+  "sent_at": "2026-08-28T14:15:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Elizabeth",
+  "body": "Hey Elizabeth,\n\nI was thinking about the brand refresh we did together in 2022.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0023",
+  "sender_id": "sender-a",
+  "contact_id": "c-021",
+  "sent_at": "2026-08-31T14:05:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Nancy",
+  "body": "Hey Nancy,\n\nIt has been a while since the podcast trailer back in 2023.\n\nWe have been doing a lot of short-form work lately.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0002",
+  "sender_id": "sender-a",
+  "contact_id": "c-001",
+  "sent_at": "2026-08-31T14:10:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Mario",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0004",
+  "sender_id": "sender-a",
+  "contact_id": "c-002",
+  "sent_at": "2026-08-31T14:21:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Charles",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0024",
+  "sender_id": "sender-a",
+  "contact_id": "c-023",
+  "sent_at": "2026-09-01T14:13:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Mary",
+  "body": "Hey Mary,\n\nIt has been a while since the social cutdowns back in 2021. Hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0026",
+  "sender_id": "sender-a",
+  "contact_id": "c-024",
+  "sent_at": "2026-09-01T14:23:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Elizabeth",
+  "body": "Hey Elizabeth,\n\nSaw the news about Miles Labs.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0027",
+  "sender_id": "sender-a",
+  "contact_id": "c-025",
+  "sent_at": "2026-09-02T14:05:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Deborah",
+  "body": "Hey Deborah,\n\nSaw the news about Short Studio.\n\nWe have been doing a lot of short-form work lately.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0028",
+  "sender_id": "sender-a",
+  "contact_id": "c-026",
+  "sent_at": "2026-09-02T14:13:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Justin",
+  "body": "Hey Justin,\n\nIt has been a while since the product demo series back in 2023. Hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0029",
+  "sender_id": "sender-a",
+  "contact_id": "c-027",
+  "sent_at": "2026-09-03T14:22:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Andrew",
+  "body": "Hey Andrew,\n\nSaw the news about Jackson Labs. congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0030",
+  "sender_id": "sender-a",
+  "contact_id": "c-028",
+  "sent_at": "2026-09-03T14:34:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Dave",
+  "body": "Hey Dave,\n\nIt has been a while since the explainer video back in 2022. Hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0031",
+  "sender_id": "sender-a",
+  "contact_id": "c-030",
+  "sent_at": "2026-09-04T14:28:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Monica",
+  "body": "Hey Monica,\n\nIt has been a while since the holiday spot back in 2021.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0016",
+  "sender_id": "sender-a",
+  "contact_id": "c-013",
+  "sent_at": "2026-09-08T14:19:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Erin",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0022",
+  "sender_id": "sender-a",
+  "contact_id": "c-020",
+  "sent_at": "2026-09-11T14:15:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Elizabeth",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0025",
+  "sender_id": "sender-a",
+  "contact_id": "c-023",
+  "sent_at": "2026-09-15T14:13:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Mary",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0032",
+  "sender_id": "sender-a",
+  "contact_id": "c-031",
+  "sent_at": "2026-10-01T14:00:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Andrea",
+  "body": "Hey Andrea,\n\nI was thinking about the launch event recap we did together in 2023. Still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley\n\nOn Tue, Mar 3, 2025 at 9:12 AM Andrea Ware <andrea.ware@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0033",
+  "sender_id": "sender-a",
+  "contact_id": "c-033",
+  "sent_at": "2026-10-02T14:26:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Michael",
+  "body": "Hey Michael,\n\nSaw the news about Rosario Labs. congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0034",
+  "sender_id": "sender-a",
+  "contact_id": "c-034",
+  "sent_at": "2026-10-02T14:31:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Edward",
+  "body": "Hey Edward,\n\nIt has been a while since the product demo series back in 2022.\n\nWe have been doing a lot of short-form work lately.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0035",
+  "sender_id": "sender-a",
+  "contact_id": "c-036",
+  "sent_at": "2026-10-05T14:04:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Jose",
+  "body": "Hey Jose,\n\nSaw the news about Barnes Group. congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0036",
+  "sender_id": "sender-a",
+  "contact_id": "c-038",
+  "sent_at": "2026-10-06T14:00:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Hannah",
+  "body": "Hey Hannah,\n\nSaw the news about Williamson Labs. congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0085",
+  "sender_id": "sender-a",
+  "contact_id": "c-093",
+  "sent_at": "2026-10-07T13:05:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Cheyenne",
+  "body": "Hey Cheyenne,\n\nSaw the news about Hunt Studio. congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0038",
+  "sender_id": "sender-a",
+  "contact_id": "c-040",
+  "sent_at": "2026-10-07T14:00:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Kimberly",
+  "body": "Hey Kimberly,\n\nSaw the news about Yates Group. congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Kimberly Baxter <kimberly.baxter@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0039",
+  "sender_id": "sender-a",
+  "contact_id": "c-041",
+  "sent_at": "2026-10-08T14:17:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Philip",
+  "body": "Hey Philip,\n\nIt has been a while since the social cutdowns back in 2021.\n\nWould you be open to a quick call in the next couple of weeks to catch up?.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0040",
+  "sender_id": "sender-a",
+  "contact_id": "c-042",
+  "sent_at": "2026-10-08T14:21:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Cynthia",
+  "body": "Hey Cynthia,\n\nIt has been a while since the explainer video back in 2023.\n\nWe have been doing a lot of short-form work lately.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0041",
+  "sender_id": "sender-a",
+  "contact_id": "c-043",
+  "sent_at": "2026-10-09T14:27:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Jason",
+  "body": "Hey Jason,\n\nI was thinking about the brand refresh we did together in 2022. Still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n\nOn Tue, Mar 3, 2025 at 9:12 AM Jason Martin <jason.martin@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0042",
+  "sender_id": "sender-a",
+  "contact_id": "c-046",
+  "sent_at": "2026-10-12T14:22:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Nancy",
+  "body": "Hey Nancy,\n\nSaw the news about Hernandez Labs. congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0043",
+  "sender_id": "sender-a",
+  "contact_id": "c-047",
+  "sent_at": "2026-10-13T14:29:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Johnny",
+  "body": "Hey Johnny,\n\nI was thinking about the social cutdowns we did together in 2021. Still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n\nOn Tue, Mar 3, 2025 at 9:12 AM Johnny Reed <johnny.reed@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0044",
+  "sender_id": "sender-a",
+  "contact_id": "c-048",
+  "sent_at": "2026-10-13T14:38:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, David",
+  "body": "Hey David,\n\nI was thinking about the social cutdowns we did together in 2021. Still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM David Sweeney <david.sweeney@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0045",
+  "sender_id": "sender-a",
+  "contact_id": "c-049",
+  "sent_at": "2026-10-14T14:22:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Steven",
+  "body": "Hey Steven,\n\nIt has been a while since the podcast trailer back in 2022. Hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0046",
+  "sender_id": "sender-a",
+  "contact_id": "c-051",
+  "sent_at": "2026-10-15T14:00:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Maria",
+  "body": "Hey Maria,\n\nIt has been a while since the podcast trailer back in 2022. Hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Maria Martin <maria.martin@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0047",
+  "sender_id": "sender-a",
+  "contact_id": "c-052",
+  "sent_at": "2026-10-15T14:05:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Stephanie",
+  "body": "Hey Stephanie,\n\nQuick one: are you still running content at your end?\n\nWe should grab a coffee when you are next in town. My treat.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0049",
+  "sender_id": "sender-a",
+  "contact_id": "c-053",
+  "sent_at": "2026-10-16T14:15:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Amy",
+  "body": "Hey Amy,\n\nQuick one: are you still running content at your end?\n\nWe should grab a coffee when you are next in town. My treat.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0072",
+  "sender_id": "sender-b",
+  "contact_id": "c-079",
+  "sent_at": "2026-10-19T14:12:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Margaret",
+  "body": "Hi Margaret,\n\nI was thinking about the brand refresh we did together in 2022 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nBest,\nJordan"
+ },
+ {
+  "send_id": "s-0073",
+  "sender_id": "sender-b",
+  "contact_id": "c-080",
+  "sent_at": "2026-10-19T14:18:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Kelly",
+  "body": "Hi Kelly,\n\nI was thinking about the product demo series we did together in 2023 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nJordan\n--\nJordan Hale\nFounder, Lumen Works\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Kelly Allen <kelly.allen@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0037",
+  "sender_id": "sender-a",
+  "contact_id": "c-038",
+  "sent_at": "2026-10-20T14:00:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Hannah",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0075",
+  "sender_id": "sender-b",
+  "contact_id": "c-081",
+  "sent_at": "2026-10-20T14:17:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Jordan",
+  "body": "Hi Jordan,\n\nI was thinking about the product demo series we did together in 2021 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan\n--\nJordan Hale\nFounder, Lumen Works\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Jordan Barnes <jordan.barnes@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0076",
+  "sender_id": "sender-b",
+  "contact_id": "c-083",
+  "sent_at": "2026-10-21T14:07:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Brandy",
+  "body": "Hi Brandy,\n\nI was thinking about the social cutdowns we did together in 2022 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan\n--\nJordan Hale\nFounder, Lumen Works\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0077",
+  "sender_id": "sender-b",
+  "contact_id": "c-086",
+  "sent_at": "2026-10-22T14:16:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Isaac",
+  "body": "Hi Isaac,\n\nI was thinking about the holiday spot we did together in 2022 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nBest,\nJordan\n--\nJordan Hale\nFounder, Lumen Works\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Isaac Smith <isaac.smith@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0078",
+  "sender_id": "sender-b",
+  "contact_id": "c-087",
+  "sent_at": "2026-10-23T14:06:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Gerald",
+  "body": "Hi Gerald,\n\nSaw the news about Hardy Studio \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nJordan\n--\nJordan Hale\nFounder, Lumen Works\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Gerald Wells <gerald.wells@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0048",
+  "sender_id": "sender-a",
+  "contact_id": "c-052",
+  "sent_at": "2026-10-29T14:05:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Stephanie",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0050",
+  "sender_id": "sender-a",
+  "contact_id": "c-053",
+  "sent_at": "2026-10-30T14:15:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Amy",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0051",
+  "sender_id": "sender-a",
+  "contact_id": "c-055",
+  "sent_at": "2026-11-02T14:09:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Jose",
+  "body": "Hey Jose,\n\nIt has been a while since the explainer video back in 2022. Hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0052",
+  "sender_id": "sender-a",
+  "contact_id": "c-056",
+  "sent_at": "2026-11-02T14:13:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Kelsey",
+  "body": "Hey Kelsey,\n\nSaw the news about Maxwell Group. congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Kelsey Patel <kelsey.patel@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0074",
+  "sender_id": "sender-b",
+  "contact_id": "c-080",
+  "sent_at": "2026-11-02T14:18:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Kelly",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0053",
+  "sender_id": "sender-a",
+  "contact_id": "c-057",
+  "sent_at": "2026-11-03T14:25:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Mark",
+  "body": "Hey Mark,\n\nSaw the news about Cain Group. congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0054",
+  "sender_id": "sender-a",
+  "contact_id": "c-058",
+  "sent_at": "2026-11-03T14:33:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Traci",
+  "body": "Hey Traci,\n\nSaw the news about Shaffer Labs. congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0055",
+  "sender_id": "sender-a",
+  "contact_id": "c-059",
+  "sent_at": "2026-11-04T14:12:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Loretta",
+  "body": "Hey Loretta,\n\nI was thinking about the podcast trailer we did together in 2023. Still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0056",
+  "sender_id": "sender-a",
+  "contact_id": "c-060",
+  "sent_at": "2026-11-04T14:23:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Zachary",
+  "body": "Hey Zachary,\n\nI was thinking about the launch event recap we did together in 2022. Still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Zachary Kelly <zachary.kelly@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0057",
+  "sender_id": "sender-a",
+  "contact_id": "c-062",
+  "sent_at": "2026-11-05T14:07:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Heather",
+  "body": "Hey Heather,\n\nSaw the news about West Labs. congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0058",
+  "sender_id": "sender-a",
+  "contact_id": "c-063",
+  "sent_at": "2026-11-06T14:02:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Sharon",
+  "body": "Hey Sharon,\n\nI was thinking about the explainer video we did together in 2023. Still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0060",
+  "sender_id": "sender-a",
+  "contact_id": "c-064",
+  "sent_at": "2026-11-06T14:06:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Michael",
+  "body": "Hey Michael,\n\nI was thinking about the podcast trailer we did together in 2022. Still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Michael Robinson <michael.robinson@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0061",
+  "sender_id": "sender-a",
+  "contact_id": "c-066",
+  "sent_at": "2026-11-09T14:02:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Rachel",
+  "body": "Hey Rachel,\n\nSaw the news about Mendoza Group. congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0079",
+  "sender_id": "sender-b",
+  "contact_id": "c-089",
+  "sent_at": "2026-11-10T14:01:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Angela",
+  "body": "Hi Angela,\n\nI was thinking about the launch event recap we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nJordan\n--\nJordan Hale\nFounder, Lumen Works\n+1 555 0100\n\nOn Tue, Mar 3, 2025 at 9:12 AM Angela Mueller <angela.mueller@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0080",
+  "sender_id": "sender-b",
+  "contact_id": "c-090",
+  "sent_at": "2026-11-10T14:08:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Ann",
+  "body": "Hi Ann,\n\nSaw the news about Hill Studio \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nJordan\n--\nJordan Hale\nFounder, Lumen Works\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0062",
+  "sender_id": "sender-a",
+  "contact_id": "c-068",
+  "sent_at": "2026-11-10T14:25:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Donna",
+  "body": "Hey Donna,\n\nI was thinking about the holiday spot we did together in 2023. Still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0064",
+  "sender_id": "sender-a",
+  "contact_id": "c-069",
+  "sent_at": "2026-11-11T14:28:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Karen",
+  "body": "Hey Karen,\n\nSaw the news about White Group. congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0065",
+  "sender_id": "sender-a",
+  "contact_id": "c-070",
+  "sent_at": "2026-11-11T14:32:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Kristina",
+  "body": "Hey Kristina,\n\nIt has been a while since the social cutdowns back in 2021. Hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0081",
+  "sender_id": "sender-b",
+  "contact_id": "c-091",
+  "sent_at": "2026-11-12T14:13:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Kelsey",
+  "body": "Hi Kelsey,\n\nSaw the news about Hoffman Studio \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan\n--\nJordan Hale\nFounder, Lumen Works\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0082",
+  "sender_id": "sender-b",
+  "contact_id": "c-092",
+  "sent_at": "2026-11-12T14:17:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Kathleen",
+  "body": "Hi Kathleen,\n\nI was thinking about the product demo series we did together in 2021 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan\n--\nJordan Hale\nFounder, Lumen Works\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0066",
+  "sender_id": "sender-a",
+  "contact_id": "c-072",
+  "sent_at": "2026-11-12T14:19:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Stacey",
+  "body": "Hey Stacey,\n\nIt has been a while since the holiday spot back in 2021. Hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0067",
+  "sender_id": "sender-a",
+  "contact_id": "c-073",
+  "sent_at": "2026-11-13T14:23:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, David",
+  "body": "Hey David,\n\nIt has been a while since the launch event recap back in 2021. Hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nWe just wrapped a campaign for a consumer brand that went really well, and the team is looking for the next project that gets us excited. Here's our latest reel <https://example.com/reel>.\n\nCheers,\nRiley\n\nOn Tue, Mar 3, 2025 at 9:12 AM David Hernandez <david.hernandez@example.com> wrote:\n> Thanks again for everything on the shoot.\n> Talk soon"
+ },
+ {
+  "send_id": "s-0068",
+  "sender_id": "sender-a",
+  "contact_id": "c-074",
+  "sent_at": "2026-11-13T14:32:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Lindsay",
+  "body": "Hey Lindsay,\n\nIt has been a while since the product demo series back in 2021. Hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0069",
+  "sender_id": "sender-a",
+  "contact_id": "c-075",
+  "sent_at": "2026-11-16T14:12:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Tina",
+  "body": "Hey Tina,\n\nI was thinking about the product demo series we did together in 2021. Still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0070",
+  "sender_id": "sender-a",
+  "contact_id": "c-076",
+  "sent_at": "2026-11-16T14:23:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Amy",
+  "body": "Hey Amy,\n\nIt has been a while since the explainer video back in 2021. Hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nCheers,\nRiley"
+ },
+ {
+  "send_id": "s-0071",
+  "sender_id": "sender-a",
+  "contact_id": "c-077",
+  "sent_at": "2026-11-17T14:11:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Tara",
+  "body": "Hey Tara,\n\nSaw the news about Rose Labs. congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0087",
+  "sender_id": "sender-b",
+  "contact_id": "c-095",
+  "sent_at": "2026-11-18T10:03:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Timothy",
+  "body": "Hey Timothy,\n\nI was thinking about the podcast trailer we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nJordan"
+ },
+ {
+  "send_id": "s-0086",
+  "sender_id": "sender-a",
+  "contact_id": "c-094",
+  "sent_at": "2026-11-18T15:40:00",
+  "stage": "initial_outreach",
+  "subject": "Catching up, Heather",
+  "body": "Hey Heather,\n\nSaw the news about Harbor Group.\n\nWe have been doing a lot of short-form work lately.\n\nCheers,\nRiley\n--\nRiley Moss\nFounder, Northwind Studio\n+1 555 0100"
+ },
+ {
+  "send_id": "s-0059",
+  "sender_id": "sender-a",
+  "contact_id": "c-063",
+  "sent_at": "2026-11-20T14:02:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Sharon",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0063",
+  "sender_id": "sender-a",
+  "contact_id": "c-068",
+  "sent_at": "2026-11-24T14:25:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Donna",
+  "body": "Hey, bumping this up."
+ },
+ {
+  "send_id": "s-0083",
+  "sender_id": "sender-b",
+  "contact_id": "c-092",
+  "sent_at": "2026-11-26T14:17:00",
+  "stage": "follow_up",
+  "subject": "Catching up, Kathleen",
+  "body": "Hey, bumping this up."
+ }
+]

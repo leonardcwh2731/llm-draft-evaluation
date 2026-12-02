@@ -1,0 +1,994 @@
+[
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-001",
+  "round_date": "2026-08-17",
+  "drafted_at": "2026-08-17T07:00:00",
+  "subject": "Catching up, Mario",
+  "body": "Hi Mario,\n\nSaw the news about Curtis Studio \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-002",
+  "round_date": "2026-08-17",
+  "drafted_at": "2026-08-17T07:00:00",
+  "subject": "Catching up, Charles",
+  "body": "Hi Charles,\n\nIt has been a while since the explainer video back in 2021 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-003",
+  "round_date": "2026-08-18",
+  "drafted_at": "2026-08-18T07:00:00",
+  "subject": "Catching up, Brian",
+  "body": "Hi Brian,\n\nSaw the news about Johnson Studio \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-004",
+  "round_date": "2026-08-18",
+  "drafted_at": "2026-08-18T07:00:00",
+  "subject": "Catching up, Ryan",
+  "body": "Hi Ryan,\n\nSaw the news about Davis Group \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-004",
+  "round_date": "2026-08-18",
+  "drafted_at": "2026-08-18T09:00:00",
+  "subject": "Catching up, Ryan",
+  "body": "Hi Ryan,\n\nSaw the news about Davis Group \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-005",
+  "round_date": "2026-08-19",
+  "drafted_at": "2026-08-19T07:00:00",
+  "subject": "Catching up, Roger",
+  "body": "Hi Roger,\n\nIt has been a while since the holiday spot back in 2021 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-006",
+  "round_date": "2026-08-19",
+  "drafted_at": "2026-08-19T07:00:00",
+  "subject": "Catching up, Jeffrey",
+  "body": "Hi Jeffrey,\n\nI was thinking about the brand refresh we did together in 2022 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-006",
+  "round_date": "2026-08-19",
+  "drafted_at": "2026-08-19T09:00:00",
+  "subject": "Catching up, Jeffrey",
+  "body": "Hi Jeffrey,\n\nI was thinking about the explainer video we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-007",
+  "round_date": "2026-08-20",
+  "drafted_at": "2026-08-20T07:00:00",
+  "subject": "Catching up, Barbara",
+  "body": "Hi Barbara,\n\nI was thinking about the product demo series we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-008",
+  "round_date": "2026-08-20",
+  "drafted_at": "2026-08-20T07:00:00",
+  "subject": "Catching up, Brandon",
+  "body": "Hi Brandon,\n\nIt has been a while since the product demo series back in 2022 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-009",
+  "round_date": "2026-08-21",
+  "drafted_at": "2026-08-21T07:00:00",
+  "subject": "Catching up, Drew",
+  "body": "Hi Drew,\n\nI was thinking about the social cutdowns we did together in 2021 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-010",
+  "round_date": "2026-08-21",
+  "drafted_at": "2026-08-21T07:00:00",
+  "subject": "Catching up, Lisa",
+  "body": "Hi Lisa,\n\nIt has been a while since the brand refresh back in 2021 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-011",
+  "round_date": "2026-08-24",
+  "drafted_at": "2026-08-24T07:00:00",
+  "subject": "Catching up, Danielle",
+  "body": "Hi Danielle,\n\nI was thinking about the launch event recap we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-011",
+  "round_date": "2026-08-24",
+  "drafted_at": "2026-08-24T09:00:00",
+  "subject": "Catching up, Danielle",
+  "body": "Hi Danielle,\n\nSaw the news about Kelley Labs \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-012",
+  "round_date": "2026-08-24",
+  "drafted_at": "2026-08-24T07:00:00",
+  "subject": "Catching up, Bryan",
+  "body": "Hi Bryan,\n\nIt has been a while since the holiday spot back in 2022 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-013",
+  "round_date": "2026-08-25",
+  "drafted_at": "2026-08-25T07:00:00",
+  "subject": "Catching up, Erin",
+  "body": "Hi Erin,\n\nIt has been a while since the explainer video back in 2021 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-014",
+  "round_date": "2026-08-25",
+  "drafted_at": "2026-08-25T07:00:00",
+  "subject": "Catching up, Brenda",
+  "body": "Hi Brenda,\n\nI was thinking about the social cutdowns we did together in 2021 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-015",
+  "round_date": "2026-08-26",
+  "drafted_at": "2026-08-26T07:00:00",
+  "subject": "Catching up, Laura",
+  "body": "Hi Laura,\n\nIt has been a while since the spring launch film back in 2023 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-016",
+  "round_date": "2026-08-26",
+  "drafted_at": "2026-08-26T07:00:00",
+  "subject": "Catching up, Autumn",
+  "body": "Hi Autumn,\n\nI was thinking about the launch event recap we did together in 2021 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-016",
+  "round_date": "2026-08-26",
+  "drafted_at": "2026-08-26T09:00:00",
+  "subject": "Catching up, Autumn",
+  "body": "Hi Autumn,\n\nIt has been a while since the launch event recap back in 2023 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-017",
+  "round_date": "2026-08-27",
+  "drafted_at": "2026-08-27T07:00:00",
+  "subject": "Catching up, Jessica",
+  "body": "Hi Jessica,\n\nI was thinking about the spring launch film we did together in 2021 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-018",
+  "round_date": "2026-08-27",
+  "drafted_at": "2026-08-27T07:00:00",
+  "subject": "Catching up, David",
+  "body": "Hi David,\n\nIt has been a while since the product demo series back in 2021 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-019",
+  "round_date": "2026-08-28",
+  "drafted_at": "2026-08-28T07:00:00",
+  "subject": "Catching up, Edwin",
+  "body": "Hi Edwin,\n\nSaw the news about Williams Group \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-020",
+  "round_date": "2026-08-28",
+  "drafted_at": "2026-08-28T07:00:00",
+  "subject": "Catching up, Elizabeth",
+  "body": "Hi Elizabeth,\n\nI was thinking about the brand refresh we did together in 2022 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-021",
+  "round_date": "2026-08-31",
+  "drafted_at": "2026-08-31T07:00:00",
+  "subject": "Catching up, Nancy",
+  "body": "Hi Nancy,\n\nIt has been a while since the podcast trailer back in 2023 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-022",
+  "round_date": "2026-08-31",
+  "drafted_at": "2026-08-31T07:00:00",
+  "subject": "Catching up, Brooke",
+  "body": "Hi Brooke,\n\nSaw the news about Bryant Studio \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-023",
+  "round_date": "2026-09-01",
+  "drafted_at": "2026-09-01T07:00:00",
+  "subject": "Catching up, Mary",
+  "body": "Hi Mary,\n\nIt has been a while since the social cutdowns back in 2021 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-024",
+  "round_date": "2026-09-01",
+  "drafted_at": "2026-09-01T07:00:00",
+  "subject": "Catching up, Elizabeth",
+  "body": "Hi Elizabeth,\n\nSaw the news about Miles Labs \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-024",
+  "round_date": "2026-09-01",
+  "drafted_at": "2026-09-01T09:00:00",
+  "subject": "Catching up, Elizabeth",
+  "body": "Hi Elizabeth,\n\nSaw the news about Miles Labs \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-025",
+  "round_date": "2026-09-02",
+  "drafted_at": "2026-09-02T07:00:00",
+  "subject": "Catching up, Deborah",
+  "body": "Hi Deborah,\n\nSaw the news about Short Studio \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-026",
+  "round_date": "2026-09-02",
+  "drafted_at": "2026-09-02T07:00:00",
+  "subject": "Catching up, Justin",
+  "body": "Hi Justin,\n\nIt has been a while since the product demo series back in 2023 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-027",
+  "round_date": "2026-09-03",
+  "drafted_at": "2026-09-03T07:00:00",
+  "subject": "Catching up, Andrew",
+  "body": "Hi Andrew,\n\nSaw the news about Jackson Labs \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-028",
+  "round_date": "2026-09-03",
+  "drafted_at": "2026-09-03T07:00:00",
+  "subject": "Catching up, Dave",
+  "body": "Hi Dave,\n\nIt has been a while since the explainer video back in 2022 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-029",
+  "round_date": "2026-09-04",
+  "drafted_at": "2026-09-04T07:00:00",
+  "subject": "Catching up, David",
+  "body": "Hi David,\n\nSaw the news about Myers Studio \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-029",
+  "round_date": "2026-09-04",
+  "drafted_at": "2026-09-04T09:00:00",
+  "subject": "Catching up, David",
+  "body": "Hi David,\n\nIt has been a while since the podcast trailer back in 2021 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-030",
+  "round_date": "2026-09-04",
+  "drafted_at": "2026-09-04T07:00:00",
+  "subject": "Catching up, Monica",
+  "body": "Hi Monica,\n\nIt has been a while since the holiday spot back in 2021 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-031",
+  "round_date": "2026-10-01",
+  "drafted_at": "2026-10-01T07:00:00",
+  "subject": "Catching up, Andrea",
+  "body": "Hi Andrea,\n\nI was thinking about the podcast trailer we did together in 2023 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-031",
+  "round_date": "2026-10-01",
+  "drafted_at": "2026-10-01T09:00:00",
+  "subject": "Catching up, Andrea",
+  "body": "Hi Andrea,\n\nI was thinking about the launch event recap we did together in 2023 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-032",
+  "round_date": "2026-10-01",
+  "drafted_at": "2026-10-01T07:00:00",
+  "subject": "Catching up, Michelle",
+  "body": "Hi Michelle,\n\nI was thinking about the spring launch film we did together in 2021 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-033",
+  "round_date": "2026-10-02",
+  "drafted_at": "2026-10-02T07:00:00",
+  "subject": "Catching up, Michael",
+  "body": "Hi Michael,\n\nI was thinking about the explainer video we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-033",
+  "round_date": "2026-10-02",
+  "drafted_at": "2026-10-02T09:00:00",
+  "subject": "Catching up, Michael",
+  "body": "Hi Michael,\n\nSaw the news about Rosario Labs \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-034",
+  "round_date": "2026-10-02",
+  "drafted_at": "2026-10-02T07:00:00",
+  "subject": "Catching up, Edward",
+  "body": "Hi Edward,\n\nIt has been a while since the social cutdowns back in 2021 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-034",
+  "round_date": "2026-10-02",
+  "drafted_at": "2026-10-02T09:00:00",
+  "subject": "Catching up, Edward",
+  "body": "Hi Edward,\n\nIt has been a while since the product demo series back in 2022 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-035",
+  "round_date": "2026-10-05",
+  "drafted_at": "2026-10-05T07:00:00",
+  "subject": "Catching up, Jesus",
+  "body": "Hi Jesus,\n\nSaw the news about Lawrence Studio \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-035",
+  "round_date": "2026-10-05",
+  "drafted_at": "2026-10-05T09:00:00",
+  "subject": "Catching up, Jesus",
+  "body": "Hi Jesus,\n\nI was thinking about the spring launch film we did together in 2021 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-036",
+  "round_date": "2026-10-05",
+  "drafted_at": "2026-10-05T07:00:00",
+  "subject": "Catching up, Jose",
+  "body": "Hi Jose,\n\nSaw the news about Barnes Group \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-037",
+  "round_date": "2026-10-06",
+  "drafted_at": "2026-10-06T07:00:00",
+  "subject": "Catching up, Mike",
+  "body": "Hi Mike,\n\nSaw the news about Benton Studio \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-037",
+  "round_date": "2026-10-06",
+  "drafted_at": "2026-10-06T09:00:00",
+  "subject": "Catching up, Mike",
+  "body": "Hi Mike,\n\nIt has been a while since the podcast trailer back in 2021 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-038",
+  "round_date": "2026-10-06",
+  "drafted_at": "2026-10-06T07:00:00",
+  "subject": "Catching up, Hannah",
+  "body": "Hi Hannah,\n\nI was thinking about the explainer video we did together in 2023 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-038",
+  "round_date": "2026-10-06",
+  "drafted_at": "2026-10-06T09:00:00",
+  "subject": "Catching up, Hannah",
+  "body": "Hi Hannah,\n\nSaw the news about Williamson Labs \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-039",
+  "round_date": "2026-10-07",
+  "drafted_at": "2026-10-07T07:00:00",
+  "subject": "Catching up, Erica",
+  "body": "Hi Erica,\n\nSaw the news about Lam Studio \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-039",
+  "round_date": "2026-10-07",
+  "drafted_at": "2026-10-07T09:00:00",
+  "subject": "Catching up, Erica",
+  "body": "Hi Erica,\n\nIt has been a while since the product demo series back in 2023 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-040",
+  "round_date": "2026-10-07",
+  "drafted_at": "2026-10-07T07:00:00",
+  "subject": "Catching up, Kimberly",
+  "body": "Hi Kimberly,\n\nSaw the news about Yates Group \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-041",
+  "round_date": "2026-10-08",
+  "drafted_at": "2026-10-08T07:00:00",
+  "subject": "Catching up, Philip",
+  "body": "Hi Philip,\n\nIt has been a while since the social cutdowns back in 2021 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-042",
+  "round_date": "2026-10-08",
+  "drafted_at": "2026-10-08T07:00:00",
+  "subject": "Catching up, Cynthia",
+  "body": "Hi Cynthia,\n\nIt has been a while since the product demo series back in 2022 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-042",
+  "round_date": "2026-10-08",
+  "drafted_at": "2026-10-08T09:00:00",
+  "subject": "Catching up, Cynthia",
+  "body": "Hi Cynthia,\n\nIt has been a while since the explainer video back in 2023 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-043",
+  "round_date": "2026-10-09",
+  "drafted_at": "2026-10-09T07:00:00",
+  "subject": "Catching up, Jason",
+  "body": "Hi Jason,\n\nSaw the news about Peterson Studio \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-043",
+  "round_date": "2026-10-09",
+  "drafted_at": "2026-10-09T09:00:00",
+  "subject": "Catching up, Jason",
+  "body": "Hi Jason,\n\nI was thinking about the brand refresh we did together in 2022 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-044",
+  "round_date": "2026-10-09",
+  "drafted_at": "2026-10-09T07:00:00",
+  "subject": "Catching up, Brian",
+  "body": "Hi Brian,\n\nSaw the news about Hernandez Labs \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-044",
+  "round_date": "2026-10-09",
+  "drafted_at": "2026-10-09T09:00:00",
+  "subject": "Catching up, Brian",
+  "body": "Hi Brian,\n\nSaw the news about Hernandez Labs \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-045",
+  "round_date": "2026-10-12",
+  "drafted_at": "2026-10-12T07:00:00",
+  "subject": "Catching up, Craig",
+  "body": "Hi Craig,\n\nSaw the news about Johnson Group \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-045",
+  "round_date": "2026-10-12",
+  "drafted_at": "2026-10-12T09:00:00",
+  "subject": "Catching up, Craig",
+  "body": "Hi Craig,\n\nIt has been a while since the brand refresh back in 2023 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-046",
+  "round_date": "2026-10-12",
+  "drafted_at": "2026-10-12T07:00:00",
+  "subject": "Catching up, Nancy",
+  "body": "Hi Nancy,\n\nSaw the news about Hernandez Labs \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-047",
+  "round_date": "2026-10-13",
+  "drafted_at": "2026-10-13T07:00:00",
+  "subject": "Catching up, Johnny",
+  "body": "Hi Johnny,\n\nIt has been a while since the product demo series back in 2023 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-047",
+  "round_date": "2026-10-13",
+  "drafted_at": "2026-10-13T09:00:00",
+  "subject": "Catching up, Johnny",
+  "body": "Hi Johnny,\n\nI was thinking about the social cutdowns we did together in 2021 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-048",
+  "round_date": "2026-10-13",
+  "drafted_at": "2026-10-13T07:00:00",
+  "subject": "Catching up, David",
+  "body": "Hi David,\n\nI was thinking about the social cutdowns we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-049",
+  "round_date": "2026-10-14",
+  "drafted_at": "2026-10-14T07:00:00",
+  "subject": "Catching up, Steven",
+  "body": "Hi Steven,\n\nSaw the news about Miller Labs \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-049",
+  "round_date": "2026-10-14",
+  "drafted_at": "2026-10-14T09:00:00",
+  "subject": "Catching up, Steven",
+  "body": "Hi Steven,\n\nIt has been a while since the podcast trailer back in 2022 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-050",
+  "round_date": "2026-10-14",
+  "drafted_at": "2026-10-14T07:00:00",
+  "subject": "Catching up, Curtis",
+  "body": "Hi Curtis,\n\nIt has been a while since the holiday spot back in 2022 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-051",
+  "round_date": "2026-10-15",
+  "drafted_at": "2026-10-15T07:00:00",
+  "subject": "Catching up, Maria",
+  "body": "Hi Maria,\n\nIt has been a while since the podcast trailer back in 2022 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-052",
+  "round_date": "2026-10-15",
+  "drafted_at": "2026-10-15T07:00:00",
+  "subject": "Catching up, Stephanie",
+  "body": "Hi Stephanie,\n\nSaw the news about Thomas Labs \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-053",
+  "round_date": "2026-10-16",
+  "drafted_at": "2026-10-16T07:00:00",
+  "subject": "Catching up, Amy",
+  "body": "Hi Amy,\n\nI was thinking about the social cutdowns we did together in 2023 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-054",
+  "round_date": "2026-10-16",
+  "drafted_at": "2026-10-16T07:00:00",
+  "subject": "Catching up, Tiffany",
+  "body": "Hi Tiffany,\n\nIt has been a while since the holiday spot back in 2023 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-055",
+  "round_date": "2026-11-02",
+  "drafted_at": "2026-11-02T07:00:00",
+  "subject": "Catching up, Jose",
+  "body": "Hi Jose,\n\nIt has been a while since the explainer video back in 2022 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-056",
+  "round_date": "2026-11-02",
+  "drafted_at": "2026-11-02T07:00:00",
+  "subject": "Catching up, Kelsey",
+  "body": "Hi Kelsey,\n\nSaw the news about Maxwell Group \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-057",
+  "round_date": "2026-11-03",
+  "drafted_at": "2026-11-03T07:00:00",
+  "subject": "Catching up, Mark",
+  "body": "Hi Mark,\n\nSaw the news about Cain Group \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-058",
+  "round_date": "2026-11-03",
+  "drafted_at": "2026-11-03T07:00:00",
+  "subject": "Catching up, Traci",
+  "body": "Hi Traci,\n\nSaw the news about Shaffer Labs \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-059",
+  "round_date": "2026-11-04",
+  "drafted_at": "2026-11-04T07:00:00",
+  "subject": "Catching up, Loretta",
+  "body": "Hi Loretta,\n\nI was thinking about the podcast trailer we did together in 2023 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-060",
+  "round_date": "2026-11-04",
+  "drafted_at": "2026-11-04T07:00:00",
+  "subject": "Catching up, Zachary",
+  "body": "Hi Zachary,\n\nI was thinking about the launch event recap we did together in 2022 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-061",
+  "round_date": "2026-11-05",
+  "drafted_at": "2026-11-05T07:00:00",
+  "subject": "Catching up, Anthony",
+  "body": "Hi Anthony,\n\nSaw the news about Green Labs \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-062",
+  "round_date": "2026-11-05",
+  "drafted_at": "2026-11-05T07:00:00",
+  "subject": "Catching up, Heather",
+  "body": "Hi Heather,\n\nSaw the news about West Labs \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-063",
+  "round_date": "2026-11-06",
+  "drafted_at": "2026-11-06T07:00:00",
+  "subject": "Catching up, Sharon",
+  "body": "Hi Sharon,\n\nI was thinking about the explainer video we did together in 2023 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-064",
+  "round_date": "2026-11-06",
+  "drafted_at": "2026-11-06T07:00:00",
+  "subject": "Catching up, Michael",
+  "body": "Hi Michael,\n\nI was thinking about the podcast trailer we did together in 2021 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-064",
+  "round_date": "2026-11-06",
+  "drafted_at": "2026-11-06T09:00:00",
+  "subject": "Catching up, Michael",
+  "body": "Hi Michael,\n\nI was thinking about the podcast trailer we did together in 2022 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-065",
+  "round_date": "2026-11-09",
+  "drafted_at": "2026-11-09T07:00:00",
+  "subject": "Catching up, James",
+  "body": "Hi James,\n\nIt has been a while since the brand refresh back in 2021 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-066",
+  "round_date": "2026-11-09",
+  "drafted_at": "2026-11-09T07:00:00",
+  "subject": "Catching up, Rachel",
+  "body": "Hi Rachel,\n\nI was thinking about the brand refresh we did together in 2023 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-066",
+  "round_date": "2026-11-09",
+  "drafted_at": "2026-11-09T09:00:00",
+  "subject": "Catching up, Rachel",
+  "body": "Hi Rachel,\n\nSaw the news about Mendoza Group \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-067",
+  "round_date": "2026-11-10",
+  "drafted_at": "2026-11-10T07:00:00",
+  "subject": "Catching up, Denise",
+  "body": "Hi Denise,\n\nIt has been a while since the social cutdowns back in 2022 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-068",
+  "round_date": "2026-11-10",
+  "drafted_at": "2026-11-10T07:00:00",
+  "subject": "Catching up, Donna",
+  "body": "Hi Donna,\n\nI was thinking about the holiday spot we did together in 2023 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-069",
+  "round_date": "2026-11-11",
+  "drafted_at": "2026-11-11T07:00:00",
+  "subject": "Catching up, Karen",
+  "body": "Hi Karen,\n\nI was thinking about the product demo series we did together in 2022 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-069",
+  "round_date": "2026-11-11",
+  "drafted_at": "2026-11-11T09:00:00",
+  "subject": "Catching up, Karen",
+  "body": "Hi Karen,\n\nSaw the news about White Group \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-070",
+  "round_date": "2026-11-11",
+  "drafted_at": "2026-11-11T07:00:00",
+  "subject": "Catching up, Kristina",
+  "body": "Hi Kristina,\n\nSaw the news about Owen Labs \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-070",
+  "round_date": "2026-11-11",
+  "drafted_at": "2026-11-11T09:00:00",
+  "subject": "Catching up, Kristina",
+  "body": "Hi Kristina,\n\nIt has been a while since the social cutdowns back in 2021 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-071",
+  "round_date": "2026-11-12",
+  "drafted_at": "2026-11-12T07:00:00",
+  "subject": "Catching up, Teresa",
+  "body": "Hi Teresa,\n\nI was thinking about the explainer video we did together in 2023 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-072",
+  "round_date": "2026-11-12",
+  "drafted_at": "2026-11-12T07:00:00",
+  "subject": "Catching up, Stacey",
+  "body": "Hi Stacey,\n\nIt has been a while since the holiday spot back in 2021 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-073",
+  "round_date": "2026-11-13",
+  "drafted_at": "2026-11-13T07:00:00",
+  "subject": "Catching up, David",
+  "body": "Hi David,\n\nIt has been a while since the launch event recap back in 2021 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-074",
+  "round_date": "2026-11-13",
+  "drafted_at": "2026-11-13T07:00:00",
+  "subject": "Catching up, Lindsay",
+  "body": "Hi Lindsay,\n\nIt has been a while since the product demo series back in 2021 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-075",
+  "round_date": "2026-11-16",
+  "drafted_at": "2026-11-16T07:00:00",
+  "subject": "Catching up, Tina",
+  "body": "Hi Tina,\n\nI was thinking about the product demo series we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-076",
+  "round_date": "2026-11-16",
+  "drafted_at": "2026-11-16T07:00:00",
+  "subject": "Catching up, Amy",
+  "body": "Hi Amy,\n\nI was thinking about the holiday spot we did together in 2023 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-076",
+  "round_date": "2026-11-16",
+  "drafted_at": "2026-11-16T09:00:00",
+  "subject": "Catching up, Amy",
+  "body": "Hi Amy,\n\nIt has been a while since the explainer video back in 2021 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-077",
+  "round_date": "2026-11-17",
+  "drafted_at": "2026-11-17T07:00:00",
+  "subject": "Catching up, Tara",
+  "body": "Hi Tara,\n\nSaw the news about Rose Labs \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-078",
+  "round_date": "2026-11-17",
+  "drafted_at": "2026-11-17T07:00:00",
+  "subject": "Catching up, Sarah",
+  "body": "Hi Sarah,\n\nIt has been a while since the podcast trailer back in 2023 \u2014 hope the team is doing well.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-079",
+  "round_date": "2026-10-19",
+  "drafted_at": "2026-10-19T07:00:00",
+  "subject": "Catching up, Margaret",
+  "body": "Hi Margaret,\n\nI was thinking about the brand refresh we did together in 2022 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-080",
+  "round_date": "2026-10-19",
+  "drafted_at": "2026-10-19T07:00:00",
+  "subject": "Catching up, Kelly",
+  "body": "Hi Kelly,\n\nI was thinking about the product demo series we did together in 2023 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-081",
+  "round_date": "2026-10-20",
+  "drafted_at": "2026-10-20T07:00:00",
+  "subject": "Catching up, Jordan",
+  "body": "Hi Jordan,\n\nI was thinking about the product demo series we did together in 2021 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-082",
+  "round_date": "2026-10-20",
+  "drafted_at": "2026-10-20T07:00:00",
+  "subject": "Catching up, Renee",
+  "body": "Hi Renee,\n\nIt has been a while since the explainer video back in 2022 \u2014 hope the team is doing well.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-083",
+  "round_date": "2026-10-21",
+  "drafted_at": "2026-10-21T07:00:00",
+  "subject": "Catching up, Brandy",
+  "body": "Hi Brandy,\n\nSaw the news about Fisher Group \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-083",
+  "round_date": "2026-10-21",
+  "drafted_at": "2026-10-21T09:00:00",
+  "subject": "Catching up, Brandy",
+  "body": "Hi Brandy,\n\nI was thinking about the social cutdowns we did together in 2022 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-084",
+  "round_date": "2026-10-21",
+  "drafted_at": "2026-10-21T07:00:00",
+  "subject": "Catching up, Samantha",
+  "body": "Hi Samantha,\n\nI was thinking about the product demo series we did together in 2022 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-085",
+  "round_date": "2026-10-22",
+  "drafted_at": "2026-10-22T07:00:00",
+  "subject": "Catching up, Alexandra",
+  "body": "Hi Alexandra,\n\nSaw the news about Alexander Group \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-086",
+  "round_date": "2026-10-22",
+  "drafted_at": "2026-10-22T07:00:00",
+  "subject": "Catching up, Isaac",
+  "body": "Hi Isaac,\n\nI was thinking about the holiday spot we did together in 2022 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-087",
+  "round_date": "2026-10-23",
+  "drafted_at": "2026-10-23T07:00:00",
+  "subject": "Catching up, Gerald",
+  "body": "Hi Gerald,\n\nSaw the news about Hardy Studio \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-088",
+  "round_date": "2026-10-23",
+  "drafted_at": "2026-10-23T07:00:00",
+  "subject": "Catching up, Angela",
+  "body": "Hi Angela,\n\nI was thinking about the brand refresh we did together in 2021 \u2014 still one of my favourites.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-089",
+  "round_date": "2026-11-10",
+  "drafted_at": "2026-11-10T07:00:00",
+  "subject": "Catching up, Angela",
+  "body": "Hi Angela,\n\nSaw the news about Rodriguez Group \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-089",
+  "round_date": "2026-11-10",
+  "drafted_at": "2026-11-10T09:00:00",
+  "subject": "Catching up, Angela",
+  "body": "Hi Angela,\n\nI was thinking about the launch event recap we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-090",
+  "round_date": "2026-11-10",
+  "drafted_at": "2026-11-10T07:00:00",
+  "subject": "Catching up, Ann",
+  "body": "Hi Ann,\n\nSaw the news about Hill Studio \u2014 congrats on the momentum this year.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-091",
+  "round_date": "2026-11-12",
+  "drafted_at": "2026-11-12T07:00:00",
+  "subject": "Catching up, Kelsey",
+  "body": "Hi Kelsey,\n\nSaw the news about Hoffman Studio \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-092",
+  "round_date": "2026-11-12",
+  "drafted_at": "2026-11-12T07:00:00",
+  "subject": "Catching up, Kathleen",
+  "body": "Hi Kathleen,\n\nI was thinking about the product demo series we did together in 2021 \u2014 still one of my favourites.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nJordan"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-093",
+  "round_date": "2026-07-14",
+  "drafted_at": "2026-07-14T07:00:00",
+  "subject": "Catching up, Cheyenne",
+  "body": "Hi Cheyenne,\n\nIt has been a while since the explainer video back in 2021 \u2014 hope the team is doing well.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-093",
+  "round_date": "2026-10-07",
+  "drafted_at": "2026-10-07T07:00:00",
+  "subject": "Catching up, Cheyenne",
+  "body": "Hi Cheyenne,\n\nSaw the news about Hunt Studio \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-093",
+  "round_date": "2026-10-07",
+  "drafted_at": "2026-10-07T09:00:00",
+  "subject": "Catching up, Cheyenne",
+  "body": "Hi Cheyenne,\n\nSaw the news about Hunt Studio \u2014 congrats on the momentum this year.\n\nWould you be open to a quick call in the next couple of weeks to catch up?\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-093",
+  "round_date": "2026-10-07",
+  "drafted_at": "2026-10-07T23:00:00",
+  "subject": "Catching up, Cheyenne",
+  "body": "Hi Cheyenne,\n\nI was thinking about the social cutdowns we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-a",
+  "contact_id": "c-094",
+  "round_date": "2026-11-18",
+  "drafted_at": "2026-11-18T07:00:00",
+  "subject": "Catching up, Heather",
+  "body": "Hi Heather,\n\nSaw the news about Harbor Labs \u2014 congrats on the momentum this year.\n\nWe have been doing a lot of short-form work lately and I would love to show you a few pieces if you are planning anything for next quarter.\n\nBest,\nRiley"
+ },
+ {
+  "sender_id": "sender-b",
+  "contact_id": "c-095",
+  "round_date": "2026-11-18",
+  "drafted_at": "2026-11-18T07:00:00",
+  "subject": "Catching up, Timothy",
+  "body": "Hi Timothy,\n\nI was thinking about the podcast trailer we did together in 2021 \u2014 still one of my favourites.\n\nIf anything video-shaped is on your list for the new year, I would love to help.\n\nBest,\nJordan"
+ }
+]

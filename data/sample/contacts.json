@@ -1,0 +1,667 @@
+{
+ "c-001": {
+  "first": "Mario",
+  "last": "Hernandez",
+  "email": "mario.hernandez@example.com",
+  "company": "Curtis Studio",
+  "sender": "sender-a"
+ },
+ "c-002": {
+  "first": "Charles",
+  "last": "Herrera",
+  "email": "charles.herrera@example.com",
+  "company": "Diaz Studio",
+  "sender": "sender-a"
+ },
+ "c-003": {
+  "first": "Brian",
+  "last": "Romero",
+  "email": "brian.romero@example.com",
+  "company": "Johnson Studio",
+  "sender": "sender-a"
+ },
+ "c-004": {
+  "first": "Ryan",
+  "last": "Jones",
+  "email": "ryan.jones@example.com",
+  "company": "Davis Group",
+  "sender": "sender-a"
+ },
+ "c-005": {
+  "first": "Roger",
+  "last": "Serrano",
+  "email": "roger.serrano@example.com",
+  "company": "Martinez Labs",
+  "sender": "sender-a"
+ },
+ "c-006": {
+  "first": "Jeffrey",
+  "last": "Burton",
+  "email": "jeffrey.burton@example.com",
+  "company": "Meza Studio",
+  "sender": "sender-a"
+ },
+ "c-007": {
+  "first": "Barbara",
+  "last": "Sanders",
+  "email": "barbara.sanders@example.com",
+  "company": "Cherry Studio",
+  "sender": "sender-a"
+ },
+ "c-008": {
+  "first": "Brandon",
+  "last": "Garrison",
+  "email": "brandon.garrison@example.com",
+  "company": "Roberts Labs",
+  "sender": "sender-a"
+ },
+ "c-009": {
+  "first": "Drew",
+  "last": "Wilson",
+  "email": "drew.wilson@example.com",
+  "company": "Parker Studio",
+  "sender": "sender-a"
+ },
+ "c-010": {
+  "first": "Lisa",
+  "last": "White",
+  "email": "lisa.white@example.com",
+  "company": "Perkins Studio",
+  "sender": "sender-a"
+ },
+ "c-011": {
+  "first": "Danielle",
+  "last": "Watson",
+  "email": "danielle.watson@example.com",
+  "company": "Kelley Labs",
+  "sender": "sender-a"
+ },
+ "c-012": {
+  "first": "Bryan",
+  "last": "Brown",
+  "email": "bryan.brown@example.com",
+  "company": "Harris Studio",
+  "sender": "sender-a"
+ },
+ "c-013": {
+  "first": "Erin",
+  "last": "Patterson",
+  "email": "erin.patterson@example.com",
+  "company": "Edwards Studio",
+  "sender": "sender-a"
+ },
+ "c-014": {
+  "first": "Brenda",
+  "last": "Chavez",
+  "email": "brenda.chavez@example.com",
+  "company": "Evans Labs",
+  "sender": "sender-a"
+ },
+ "c-015": {
+  "first": "Laura",
+  "last": "Hale",
+  "email": "laura.hale@example.com",
+  "company": "Sanchez Group",
+  "sender": "sender-a"
+ },
+ "c-016": {
+  "first": "Autumn",
+  "last": "Fox",
+  "email": "autumn.fox@example.com",
+  "company": "Golden Studio",
+  "sender": "sender-a"
+ },
+ "c-017": {
+  "first": "Jessica",
+  "last": "Roberts",
+  "email": "jessica.roberts@example.com",
+  "company": "Baird Group",
+  "sender": "sender-a"
+ },
+ "c-018": {
+  "first": "David",
+  "last": "Barnes",
+  "email": "david.barnes@example.com",
+  "company": "Sherman Labs",
+  "sender": "sender-a"
+ },
+ "c-019": {
+  "first": "Edwin",
+  "last": "Burns",
+  "email": "edwin.burns@example.com",
+  "company": "Williams Group",
+  "sender": "sender-a"
+ },
+ "c-020": {
+  "first": "Elizabeth",
+  "last": "Duran",
+  "email": "elizabeth.duran@example.com",
+  "company": "Berry Group",
+  "sender": "sender-a"
+ },
+ "c-021": {
+  "first": "Nancy",
+  "last": "Edwards",
+  "email": "nancy.edwards@example.com",
+  "company": "Dominguez Studio",
+  "sender": "sender-a"
+ },
+ "c-022": {
+  "first": "Brooke",
+  "last": "Riley",
+  "email": "brooke.riley@example.com",
+  "company": "Bryant Studio",
+  "sender": "sender-a"
+ },
+ "c-023": {
+  "first": "Mary",
+  "last": "Duffy",
+  "email": "mary.duffy@example.com",
+  "company": "Wells Studio",
+  "sender": "sender-a"
+ },
+ "c-024": {
+  "first": "Elizabeth",
+  "last": "Brown",
+  "email": "elizabeth.brown@example.com",
+  "company": "Miles Labs",
+  "sender": "sender-a"
+ },
+ "c-025": {
+  "first": "Deborah",
+  "last": "Kaiser",
+  "email": "deborah.kaiser@example.com",
+  "company": "Short Studio",
+  "sender": "sender-a"
+ },
+ "c-026": {
+  "first": "Justin",
+  "last": "Cruz",
+  "email": "justin.cruz@example.com",
+  "company": "Barnett Studio",
+  "sender": "sender-a"
+ },
+ "c-027": {
+  "first": "Andrew",
+  "last": "Murray",
+  "email": "andrew.murray@example.com",
+  "company": "Jackson Labs",
+  "sender": "sender-a"
+ },
+ "c-028": {
+  "first": "Dave",
+  "last": "Brown",
+  "email": "dave.brown@example.com",
+  "company": "Tate Studio",
+  "sender": "sender-a"
+ },
+ "c-029": {
+  "first": "David",
+  "last": "Wright",
+  "email": "david.wright@example.com",
+  "company": "Myers Studio",
+  "sender": "sender-a"
+ },
+ "c-030": {
+  "first": "Monica",
+  "last": "Miller",
+  "email": "monica.miller@example.com",
+  "company": "Cole Labs",
+  "sender": "sender-a"
+ },
+ "c-031": {
+  "first": "Andrea",
+  "last": "Ware",
+  "email": "andrea.ware@example.com",
+  "company": "Fuentes Labs",
+  "sender": "sender-a"
+ },
+ "c-032": {
+  "first": "Michelle",
+  "last": "Ramirez",
+  "email": "michelle.ramirez@example.com",
+  "company": "Perry Studio",
+  "sender": "sender-a"
+ },
+ "c-033": {
+  "first": "Michael",
+  "last": "Henson",
+  "email": "michael.henson@example.com",
+  "company": "Rosario Labs",
+  "sender": "sender-a"
+ },
+ "c-034": {
+  "first": "Edward",
+  "last": "Thompson",
+  "email": "edward.thompson@example.com",
+  "company": "Hall Studio",
+  "sender": "sender-a"
+ },
+ "c-035": {
+  "first": "Jesus",
+  "last": "Washington",
+  "email": "jesus.washington@example.com",
+  "company": "Lawrence Studio",
+  "sender": "sender-a"
+ },
+ "c-036": {
+  "first": "Jose",
+  "last": "Smith",
+  "email": "jose.smith@example.com",
+  "company": "Barnes Group",
+  "sender": "sender-a"
+ },
+ "c-037": {
+  "first": "Mike",
+  "last": "Knight",
+  "email": "mike.knight@example.com",
+  "company": "Benton Studio",
+  "sender": "sender-a"
+ },
+ "c-038": {
+  "first": "Hannah",
+  "last": "Robertson",
+  "email": "hannah.robertson@example.com",
+  "company": "Williamson Labs",
+  "sender": "sender-a"
+ },
+ "c-039": {
+  "first": "Erica",
+  "last": "Brown",
+  "email": "erica.brown@example.com",
+  "company": "Lam Studio",
+  "sender": "sender-a"
+ },
+ "c-040": {
+  "first": "Kimberly",
+  "last": "Baxter",
+  "email": "kimberly.baxter@example.com",
+  "company": "Yates Group",
+  "sender": "sender-a"
+ },
+ "c-041": {
+  "first": "Philip",
+  "last": "Ross",
+  "email": "philip.ross@example.com",
+  "company": "Garcia Labs",
+  "sender": "sender-a"
+ },
+ "c-042": {
+  "first": "Cynthia",
+  "last": "Brown",
+  "email": "cynthia.brown@example.com",
+  "company": "Jones Studio",
+  "sender": "sender-a"
+ },
+ "c-043": {
+  "first": "Jason",
+  "last": "Martin",
+  "email": "jason.martin@example.com",
+  "company": "Peterson Studio",
+  "sender": "sender-a"
+ },
+ "c-044": {
+  "first": "Brian",
+  "last": "Smith",
+  "email": "brian.smith@example.com",
+  "company": "Hernandez Labs",
+  "sender": "sender-a"
+ },
+ "c-045": {
+  "first": "Craig",
+  "last": "Cox",
+  "email": "craig.cox@example.com",
+  "company": "Johnson Group",
+  "sender": "sender-a"
+ },
+ "c-046": {
+  "first": "Nancy",
+  "last": "Mendez",
+  "email": "nancy.mendez@example.com",
+  "company": "Hernandez Labs",
+  "sender": "sender-a"
+ },
+ "c-047": {
+  "first": "Johnny",
+  "last": "Reed",
+  "email": "johnny.reed@example.com",
+  "company": "Diaz Group",
+  "sender": "sender-a"
+ },
+ "c-048": {
+  "first": "David",
+  "last": "Sweeney",
+  "email": "david.sweeney@example.com",
+  "company": "Kaiser Labs",
+  "sender": "sender-a"
+ },
+ "c-049": {
+  "first": "Steven",
+  "last": "Webb",
+  "email": "steven.webb@example.com",
+  "company": "Miller Labs",
+  "sender": "sender-a"
+ },
+ "c-050": {
+  "first": "Curtis",
+  "last": "Cooper",
+  "email": "curtis.cooper@example.com",
+  "company": "Baker Labs",
+  "sender": "sender-a"
+ },
+ "c-051": {
+  "first": "Maria",
+  "last": "Martin",
+  "email": "maria.martin@example.com",
+  "company": "Johnson Labs",
+  "sender": "sender-a"
+ },
+ "c-052": {
+  "first": "Stephanie",
+  "last": "Rice",
+  "email": "stephanie.rice@example.com",
+  "company": "Thomas Labs",
+  "sender": "sender-a"
+ },
+ "c-053": {
+  "first": "Amy",
+  "last": "Johnson",
+  "email": "amy.johnson@example.com",
+  "company": "Rice Group",
+  "sender": "sender-a"
+ },
+ "c-054": {
+  "first": "Tiffany",
+  "last": "Boyer",
+  "email": "tiffany.boyer@example.com",
+  "company": "Horton Labs",
+  "sender": "sender-a"
+ },
+ "c-055": {
+  "first": "Jose",
+  "last": "Richardson",
+  "email": "jose.richardson@example.com",
+  "company": "Jackson Labs",
+  "sender": "sender-a"
+ },
+ "c-056": {
+  "first": "Kelsey",
+  "last": "Patel",
+  "email": "kelsey.patel@example.com",
+  "company": "Maxwell Group",
+  "sender": "sender-a"
+ },
+ "c-057": {
+  "first": "Mark",
+  "last": "Walker",
+  "email": "mark.walker@example.com",
+  "company": "Cain Group",
+  "sender": "sender-a"
+ },
+ "c-058": {
+  "first": "Traci",
+  "last": "Farrell",
+  "email": "traci.farrell@example.com",
+  "company": "Shaffer Labs",
+  "sender": "sender-a"
+ },
+ "c-059": {
+  "first": "Loretta",
+  "last": "Singh",
+  "email": "loretta.singh@example.com",
+  "company": "Perez Group",
+  "sender": "sender-a"
+ },
+ "c-060": {
+  "first": "Zachary",
+  "last": "Kelly",
+  "email": "zachary.kelly@example.com",
+  "company": "Johnson Group",
+  "sender": "sender-a"
+ },
+ "c-061": {
+  "first": "Anthony",
+  "last": "Ramirez",
+  "email": "anthony.ramirez@example.com",
+  "company": "Green Labs",
+  "sender": "sender-a"
+ },
+ "c-062": {
+  "first": "Heather",
+  "last": "Huber",
+  "email": "heather.huber@example.com",
+  "company": "West Labs",
+  "sender": "sender-a"
+ },
+ "c-063": {
+  "first": "Sharon",
+  "last": "Travis",
+  "email": "sharon.travis@example.com",
+  "company": "Friedman Labs",
+  "sender": "sender-a"
+ },
+ "c-064": {
+  "first": "Michael",
+  "last": "Robinson",
+  "email": "michael.robinson@example.com",
+  "company": "Perez Labs",
+  "sender": "sender-a"
+ },
+ "c-065": {
+  "first": "James",
+  "last": "Harris",
+  "email": "james.harris@example.com",
+  "company": "Hanson Group",
+  "sender": "sender-a"
+ },
+ "c-066": {
+  "first": "Rachel",
+  "last": "Pittman",
+  "email": "rachel.pittman@example.com",
+  "company": "Mendoza Group",
+  "sender": "sender-a"
+ },
+ "c-067": {
+  "first": "Denise",
+  "last": "Marsh",
+  "email": "denise.marsh@example.com",
+  "company": "Miller Group",
+  "sender": "sender-a"
+ },
+ "c-068": {
+  "first": "Donna",
+  "last": "Browning",
+  "email": "donna.browning@example.com",
+  "company": "Casey Group",
+  "sender": "sender-a"
+ },
+ "c-069": {
+  "first": "Karen",
+  "last": "Woods",
+  "email": "karen.woods@example.com",
+  "company": "White Group",
+  "sender": "sender-a"
+ },
+ "c-070": {
+  "first": "Kristina",
+  "last": "Cook",
+  "email": "kristina.cook@example.com",
+  "company": "Owen Labs",
+  "sender": "sender-a"
+ },
+ "c-071": {
+  "first": "Teresa",
+  "last": "Foster",
+  "email": "teresa.foster@example.com",
+  "company": "Morales Studio",
+  "sender": "sender-a"
+ },
+ "c-072": {
+  "first": "Stacey",
+  "last": "Hardy",
+  "email": "stacey.hardy@example.com",
+  "company": "Jackson Studio",
+  "sender": "sender-a"
+ },
+ "c-073": {
+  "first": "David",
+  "last": "Hernandez",
+  "email": "david.hernandez@example.com",
+  "company": "Stein Studio",
+  "sender": "sender-a"
+ },
+ "c-074": {
+  "first": "Lindsay",
+  "last": "Thomas",
+  "email": "lindsay.thomas@example.com",
+  "company": "Serrano Labs",
+  "sender": "sender-a"
+ },
+ "c-075": {
+  "first": "Tina",
+  "last": "Sandoval",
+  "email": "tina.sandoval@example.com",
+  "company": "Bell Labs",
+  "sender": "sender-a"
+ },
+ "c-076": {
+  "first": "Amy",
+  "last": "Anderson",
+  "email": "amy.anderson@example.com",
+  "company": "Smith Studio",
+  "sender": "sender-a"
+ },
+ "c-077": {
+  "first": "Tara",
+  "last": "Santos",
+  "email": "tara.santos@example.com",
+  "company": "Rose Labs",
+  "sender": "sender-a"
+ },
+ "c-078": {
+  "first": "Sarah",
+  "last": "Hamilton",
+  "email": "sarah.hamilton@example.com",
+  "company": "Wiggins Studio",
+  "sender": "sender-a"
+ },
+ "c-079": {
+  "first": "Margaret",
+  "last": "Clark",
+  "email": "margaret.clark@example.com",
+  "company": "King Labs",
+  "sender": "sender-b"
+ },
+ "c-080": {
+  "first": "Kelly",
+  "last": "Allen",
+  "email": "kelly.allen@example.com",
+  "company": "Willis Labs",
+  "sender": "sender-b"
+ },
+ "c-081": {
+  "first": "Jordan",
+  "last": "Barnes",
+  "email": "jordan.barnes@example.com",
+  "company": "Anderson Labs",
+  "sender": "sender-b"
+ },
+ "c-082": {
+  "first": "Renee",
+  "last": "Gomez",
+  "email": "renee.gomez@example.com",
+  "company": "Ellis Studio",
+  "sender": "sender-b"
+ },
+ "c-083": {
+  "first": "Brandy",
+  "last": "Strong",
+  "email": "brandy.strong@example.com",
+  "company": "Fisher Group",
+  "sender": "sender-b"
+ },
+ "c-084": {
+  "first": "Samantha",
+  "last": "Shaw",
+  "email": "samantha.shaw@example.com",
+  "company": "Schmidt Group",
+  "sender": "sender-b"
+ },
+ "c-085": {
+  "first": "Alexandra",
+  "last": "Smith",
+  "email": "alexandra.smith@example.com",
+  "company": "Alexander Group",
+  "sender": "sender-b"
+ },
+ "c-086": {
+  "first": "Isaac",
+  "last": "Smith",
+  "email": "isaac.smith@example.com",
+  "company": "Lloyd Studio",
+  "sender": "sender-b"
+ },
+ "c-087": {
+  "first": "Gerald",
+  "last": "Wells",
+  "email": "gerald.wells@example.com",
+  "company": "Hardy Studio",
+  "sender": "sender-b"
+ },
+ "c-088": {
+  "first": "Angela",
+  "last": "Nguyen",
+  "email": "angela.nguyen@example.com",
+  "company": "Holmes Studio",
+  "sender": "sender-b"
+ },
+ "c-089": {
+  "first": "Angela",
+  "last": "Mueller",
+  "email": "angela.mueller@example.com",
+  "company": "Rodriguez Group",
+  "sender": "sender-b"
+ },
+ "c-090": {
+  "first": "Ann",
+  "last": "Wright",
+  "email": "ann.wright@example.com",
+  "company": "Hill Studio",
+  "sender": "sender-b"
+ },
+ "c-091": {
+  "first": "Kelsey",
+  "last": "Romero",
+  "email": "kelsey.romero@example.com",
+  "company": "Hoffman Studio",
+  "sender": "sender-b"
+ },
+ "c-092": {
+  "first": "Kathleen",
+  "last": "Gaines",
+  "email": "kathleen.gaines@example.com",
+  "company": "Ramos Labs",
+  "sender": "sender-b"
+ },
+ "c-093": {
+  "first": "Cheyenne",
+  "last": "Wagner",
+  "email": "cheyenne.wagner@example.com",
+  "company": "Hunt Studio",
+  "sender": "sender-a"
+ },
+ "c-094": {
+  "first": "Heather",
+  "last": "Chavez",
+  "email": "heather.chavez@example.com",
+  "company": "Harbor Labs",
+  "sender": "sender-a"
+ },
+ "c-095": {
+  "first": "Timothy",
+  "last": "David",
+  "email": "timothy.david@example.com",
+  "company": "Lyons Labs",
+  "sender": "sender-b"
+ }
+}
