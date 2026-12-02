@@ -1,7 +1,7 @@
 # Architecture
 
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}}}%%
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     subgraph IN["Inputs"]
       GW["Spot each<br/>send<br/>(Gmail)"] --> PS["Pass it on<br/>(Google<br/>Pub/Sub)"] --> WH["Receive<br/>the alert"]

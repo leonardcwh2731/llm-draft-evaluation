@@ -19,7 +19,7 @@ You can't improve AI-written outreach you don't measure. "The client sent it" do
 ## How it works
 
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}}}%%
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     G["Spot each<br/>send<br/>(Gmail)"] --> S["Real sends"]
     NL["Nightly<br/>catch-up<br/>sweep"] --> S
