@@ -30,7 +30,7 @@
 
 **Why.** One email is an anecdote. A sender may shorten one note because of context the model cannot see. Checking against their own history separates a habit from a one-off.
 
-**Trade-off.** Learning is slow for new senders and may miss a real style change for a few weeks. Thresholds here are example values.
+**Trade-off.** Learning is slow for new senders and may miss a real style change for a few weeks. These are the production thresholds.
 
 ## 5. Every change is logged and revertible
 

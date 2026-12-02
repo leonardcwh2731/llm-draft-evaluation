@@ -20,25 +20,31 @@ You can't improve AI-written outreach you don't measure. "The client sent it" do
 
 ```mermaid
 flowchart LR
+    G[Gmail API<br/>users.watch on SENT] --> PS[Google Cloud Pub/Sub] --> W[Webhook]
+    NL[Nightly Outreach Ledger<br/>Gmail API sweep] --> S
+    W --> S[Real sends]
     D[AI drafts<br/>per suggestion round] --> P[Round pairing]
-    S[Real sends] --> P
+    S --> P
     P --> N[Normalise text]
     N --> M[Per-pair metrics<br/>kept % / added % / class]
     S --> T[Time to send<br/>gap within a sitting]
     M --> A[Period aggregates]
     T --> A
     A --> V[Month-to-date verdict<br/>progressing / stalling]
-    M --> L[LLM proposes<br/>candidate rules]
+    M --> SL[Send report<br/>to Slack]
+    M --> L[Claude Sonnet proposes<br/>candidate rules]
     L --> B{Bias check<br/>last 10-20 sends}
-    B -- passes --> R[(Rule store<br/>+ change log)]
+    B -- passes --> R[(Rule store + change log<br/>Supabase Postgres in prod, SQLite here)]
     B -- fails --> X[Rejected, with reason]
     R -. revert .-> R
 ```
 
+0. **Detect sends.** Gmail `users.watch` on the SENT label publishes to Google Cloud Pub/Sub, which pushes to a webhook; the webhook reads the new messages through the Gmail API. A nightly Outreach Ledger sweep over the Gmail API catches anything the push missed.
 1. **Pair.** A send belongs to the round it falls in: the earliest initial outreach on or after the suggestion date and before the contact's next suggestion. Inside that round, the draft is the newest one written on or before the send.
 2. **Normalise and measure.** Both sides are cleaned the same way, then compared word by word. Kept % uses the draft as the denominator (adding a paragraph does not count against the draft). Added % uses the send.
 3. **Aggregate.** Four measures per window: compose time, draft used, client-added words, reach rate. A measure is *progressing* if it is better than last month by any amount, *stalling* otherwise. The overall verdict is the majority; a tie is broken by whether the stalling measures are still inside their KPI.
-4. **Learn carefully.** An LLM proposes up to a few rules from one pair. Each rule is judged, email by email, against the sender's recent sends; the code counts the verdicts. Contact-specific edits are never generalised. At most two rules change per email.
+4. **Report.** Each send's metrics and rule decisions are posted to Slack.
+5. **Learn carefully.** Claude Sonnet proposes up to a few rules from one pair. Each rule is judged, email by email, against the sender's recent sends; the code counts the verdicts. Contact-specific edits are never generalised. At most two rules change per email.
 
 More in [docs/architecture.md](docs/architecture.md).
 
@@ -54,7 +60,7 @@ pip install -e .
 python examples/run_demo.py
 ```
 
-No API keys needed: the LLM steps use a deterministic mock. Set `ANTHROPIC_API_KEY` and `pip install -e ".[llm]"` to use a real model. Sample output (synthetic data, trimmed):
+No API keys needed: Gmail, Claude and Slack all have mock adapters that are the default. Real adapters live in `src/draft_eval/adapters/` (`gmail.py`, `anthropic_claude.py`, `slack.py`) and read keys from env (see `.env.example`); tests never call them. Sample output (synthetic data, trimmed):
 
 ```text
 == 1. Pairing ============================================================
@@ -92,7 +98,7 @@ Sender B, send s-0087, bias sample = 11 past sends
   [reject] Open with 'Hey <first name>,'
            1 of 11 past sends support it, 10 contradict: not a habit yet (needs 5)
 
-== 7. Change log and revert ==============================================
+== 8. Change log and revert ==============================================
 change #1 from send s-0086 added ["Open with 'Hey <first name>,'", 'Do not use em dashes']
 revert #1 -> rules now: (none)
 ```
@@ -113,4 +119,8 @@ Regenerate the fixtures with `python scripts/make_sample_data.py` (Faker, fixed 
 
 ## Stack
 
-Python 3.9+, standard library only at runtime (`difflib`, `sqlite3`), optional Anthropic SDK, pytest, ruff, Faker for fixtures, GitHub Actions, gitleaks.
+- **Gmail API** (`users.watch`, history, messages) + **Google Cloud Pub/Sub** push for real-time send detection; nightly Outreach Ledger sweep over the Gmail API
+- **Claude Sonnet** (Anthropic API) to propose and judge writing rules
+- **Slack** Web API for per-send reports
+- **Supabase Postgres** in production; SQLite in this repo
+- Python 3.9+ (`difflib`, `sqlite3`), pytest, ruff, Faker, GitHub Actions, gitleaks

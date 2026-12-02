@@ -6,6 +6,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from draft_eval.adapters.slack import ConsoleReporter, format_send_report
 from draft_eval.aggregate import months, mtd_progress, window_stats
 from draft_eval.learning import learn_from_send
 from draft_eval.llm import default_adapters
@@ -106,9 +107,13 @@ def main() -> None:
             print(f"           {d.reason}")
         print(f"  rules now: {store.rules(sender) or '(none)'}")
 
+    header("7. Send report (posted to Slack in production; printed here)")
+    latest_a = [p for p in pairs if p.send.sender_id == "sender-a"][-1]
+    ConsoleReporter().post(format_send_report(latest_a, reports["sender-a"]))
+
     change = reports["sender-a"].change_id
     if change is not None:
-        header("7. Change log and revert")
+        header("8. Change log and revert")
         rec = store.change(change)
         print(f"change #{rec['id']} from send {rec['send_id']} added {rec['added']}")
         print(f"revert #{change} -> rules now: {store.revert(change) or '(none)'}")

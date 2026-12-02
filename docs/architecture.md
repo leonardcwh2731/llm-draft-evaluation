@@ -3,8 +3,10 @@
 ```mermaid
 flowchart TD
     subgraph Inputs
+      GW[Gmail API users.watch SENT] --> PS[Google Cloud Pub/Sub push] --> WH[Webhook<br/>adapters/gmail.py]
+      NL[Nightly Outreach Ledger sweep<br/>Gmail API] --> S
+      WH --> S[Send<br/>sender, contact, sent_at, stage, body]
       D[Draft<br/>sender, contact, round_date, drafted_at, body]
-      S[Send<br/>sender, contact, sent_at, stage, body]
     end
     D --> PR[pairing.pair_sends]
     S --> PR
@@ -15,11 +17,12 @@ flowchart TD
     MT --> AG[aggregate.window_stats]
     TM --> AG
     AG --> MTD[aggregate.mtd_progress]
-    PAIR --> LP[llm.RuleProposer]
+    MT --> SR[Slack send report<br/>adapters/slack.py]
+    PAIR --> LP[Claude Sonnet RuleProposer<br/>adapters/anthropic_claude.py]
     LP --> BC[learning.count_verdicts<br/>llm.RuleJudge per past send]
     BC --> DC[learning.decide]
     DC --> AP[learning.apply_rules]
-    AP --> ST[(store.RuleStore<br/>SQLite rules + changes)]
+    AP --> ST[(store.RuleStore<br/>Supabase Postgres in prod, SQLite here)]
 ```
 
 ## Data flow
@@ -36,8 +39,10 @@ flowchart TD
 
 | Interface | Mock (default) | Real (optional) |
 |---|---|---|
-| `RuleProposer.propose(draft, sent, rules)` | `MockProposer`: detects greeting, sign-off, em dash, length and renamed-company edits | `AnthropicProposer`, needs `ANTHROPIC_API_KEY` |
-| `RuleJudge.judge(rule, past_send)` | `MockJudge`: checks the rule's feature on the past send | `AnthropicJudge` |
-| Storage | `RuleStore(":memory:")` | `RuleStore("rules.db")` (SQLite file) |
+| Send detection | `FixtureSendSource` | `GmailSendSource` (`users.watch`, `history.list`, nightly sweep), `GOOGLE_OAUTH_ACCESS_TOKEN`, `GMAIL_PUSH_TOPIC` |
+| `RuleProposer.propose(draft, sent, rules)` | `MockProposer`: detects greeting, sign-off, em dash, length and renamed-company edits | `ClaudeProposer` (Claude Sonnet), `ANTHROPIC_API_KEY` |
+| `RuleJudge.judge(rule, past_send)` | `MockJudge`: checks the rule's feature on the past send | `ClaudeJudge` (Claude Sonnet) |
+| Send report | `ConsoleReporter` | `SlackReporter` (`chat.postMessage`), `SLACK_BOT_TOKEN`, `SLACK_CHANNEL_ID` |
+| Storage | `RuleStore(":memory:")` | SQLite file here; Supabase Postgres in production |
 
 Prompts in `llm.py` are short examples, not the production prompts.
