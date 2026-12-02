@@ -1,6 +1,6 @@
 # LLM Draft Evaluation: know how much of each AI-written email was really used
 
-> Part of Relationship Digest, a system I built and run in production for B2B creative agencies. See the [hub repo](https://github.com/leonardcwh2731/relationship-digest).
+> Part of Relationship Digest, a system I built and run in production for B2B creative agencies. See the [hub repo](https://github.com/leonardcwh2731/veraops).
 
 ![ci](https://github.com/leonardcwh2731/llm-draft-evaluation/actions/workflows/ci.yml/badge.svg)
 
