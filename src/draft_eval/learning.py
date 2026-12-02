@@ -19,7 +19,7 @@ from .llm import CONDITIONAL, GENERALIZABLE, CandidateRule, RuleJudge, RulePropo
 from .models import Pair, Send
 from .store import RuleStore
 
-# example values
+# production values
 SAMPLE_MIN = 10
 SAMPLE_MAX = 20
 MIN_SUPPORT_COUNT = 5

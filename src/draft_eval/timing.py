@@ -11,7 +11,7 @@ from typing import Dict, Iterable, Optional
 
 from .models import Send
 
-SESSION_MAX_GAP = timedelta(minutes=120)  # example value
+SESSION_MAX_GAP = timedelta(minutes=120)  # production value
 
 
 def compose_seconds(sends: Iterable[Send]) -> Dict[str, Optional[float]]:

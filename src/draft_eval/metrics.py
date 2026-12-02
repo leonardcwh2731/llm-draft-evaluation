@@ -11,7 +11,7 @@ from typing import Dict, List
 
 from .normalize import words, written_copy
 
-# example values
+# example values (invented for this repo)
 USED_MIN_KEPT_PCT = 50.0
 REWRITE_CLASSES = (  # (name, minimum kept %, maximum added %)
     ("sent_as_is", 95.0, 5.0),

@@ -1,4 +1,6 @@
-"""LLM interfaces for rule learning, with a deterministic mock and an optional real adapter.
+"""LLM interfaces for rule learning, with a deterministic mock (default).
+
+The production adapter (Claude Sonnet) lives in ``adapters/anthropic_claude.py``.
 
 Two jobs, two interfaces:
   RuleProposer  reads one (draft, send) pair and proposes candidate writing rules.
@@ -132,46 +134,6 @@ class MockJudge:
         return "na"
 
 
-class AnthropicProposer:  # pragma: no cover - needs a network key
-    """Real proposer. Used only when ANTHROPIC_API_KEY is set."""
-
-    def __init__(self, model: str = "claude-sonnet-4-6") -> None:
-        import anthropic
-
-        self.client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
-        self.model = model
-
-    def propose(self, draft: str, sent: str, existing_rules: List[str]) -> List[CandidateRule]:
-        user = (f"EXISTING RULES: {json.dumps(existing_rules)}\n\nDRAFT:\n{written_copy(draft)}"
-                f"\n\nSENT:\n{written_copy(sent)}")
-        msg = self.client.messages.create(model=self.model, max_tokens=1200,
-                                          system=PROPOSE_PROMPT,
-                                          messages=[{"role": "user", "content": user}])
-        data = _last_json(msg.content[0].text) or {}
-        return [CandidateRule(rule=f.get("rule", ""), scope=f.get("scope", CONTACT_SPECIFIC),
-                              why=f.get("why", ""), action=f.get("action", "add"),
-                              replaces=f.get("replaces", ""))
-                for f in data.get("fixes", []) if f.get("rule")]
-
-
-class AnthropicJudge:  # pragma: no cover - needs a network key
-    """Real judge. Used only when ANTHROPIC_API_KEY is set."""
-
-    def __init__(self, model: str = "claude-sonnet-4-6") -> None:
-        import anthropic
-
-        self.client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
-        self.model = model
-
-    def judge(self, rule: CandidateRule, past_send: str) -> str:
-        msg = self.client.messages.create(
-            model=self.model, max_tokens=50, system=JUDGE_PROMPT,
-            messages=[{"role": "user", "content": f"RULE: {rule.rule}\n\nEMAIL:\n"
-                                                  f"{written_copy(past_send)[:900]}"}])
-        v = (_last_json(msg.content[0].text) or {}).get("verdict")
-        return v if v in VERDICTS else "na"
-
-
 def _last_json(text: str) -> Optional[dict]:
     """Decode the LAST complete JSON object in a reply (a model may revise itself)."""
     dec, found, i = json.JSONDecoder(), None, 0
@@ -189,11 +151,13 @@ def _last_json(text: str) -> Optional[dict]:
         i = end
 
 
-def default_adapters() -> Tuple[RuleProposer, RuleJudge]:
-    """Mock adapters unless ANTHROPIC_API_KEY is set and the SDK is installed."""
-    if os.environ.get("ANTHROPIC_API_KEY"):
+def default_adapters(use_real: bool = False) -> Tuple[RuleProposer, RuleJudge]:
+    """Mock adapters by default. With ``use_real`` and ANTHROPIC_API_KEY set, Claude Sonnet."""
+    if use_real and os.environ.get("ANTHROPIC_API_KEY"):
         try:
-            return AnthropicProposer(), AnthropicJudge()
+            from .adapters.anthropic_claude import ClaudeJudge, ClaudeProposer
+
+            return ClaudeProposer(), ClaudeJudge()
         except ImportError:
             pass
     return MockProposer(), MockJudge()

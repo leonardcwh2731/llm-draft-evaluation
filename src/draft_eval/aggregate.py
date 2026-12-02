@@ -23,7 +23,7 @@ PROGRESSING = "progressing"
 STALLING = "stalling"
 DIRECTION = {"time": -1, "used": 1, "added": -1, "rate": 1}
 
-# example values
+# production values
 KPI: Dict[str, Callable[[float], bool]] = {
     "time": lambda x: x <= 300,
     "used": lambda x: x >= 80,
