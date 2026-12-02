@@ -39,7 +39,7 @@ flowchart LR
     R -.->|"undo"| R
 ```
 
-0. **Spot each send.** Gmail alerts the system (through Google Cloud Pub/Sub) the moment the sender sends an email, and the system reads the new message. A **nightly catch-up sweep** of Gmail picks up anything the alert missed.
+0. **Spot each send.** The sender copies (CC/BCC) a shared inbox on outreach. A Google Apps Script in that inbox sends each new message ID to the system every minute, and the system reads the message through the Gmail API. A **nightly catch-up sweep** of the shared inbox picks up anything the ping missed.
 1. **Match send to its draft.** A send belongs to the round it falls in: the earliest first outreach on or after the suggestion date and before the contact's next suggestion. Inside that round, the draft is the newest one written on or before the send.
 2. **Clean up both texts, then measure words kept and added.** Both sides are cleaned the same way, then compared word by word. Kept % is measured against the draft (adding a paragraph does not count against the draft). Added % is measured against the send.
 3. **Totals per period and the verdict.** Four measures per period: time spent writing, draft used, words the sender added, reach rate. A measure is *progressing* if it is better than last month by any amount, *stalling* otherwise. The overall verdict is the majority; a tie is broken by whether the stalling measures are still inside their target.
@@ -47,6 +47,17 @@ flowchart LR
 5. **Suggest new rules, then check them.** Claude suggests up to a few rules from one send. Each rule is judged, email by email, against the sender's recent sends; the code counts the verdicts. Edits specific to one contact are never turned into rules. At most two rules change per email, and each change can be undone.
 
 More in [docs/architecture.md](docs/architecture.md).
+
+## Where this repo simplifies production
+
+- **Send detection.** This repo's Gmail adapter watches the sender's SENT label through Google
+  Cloud Pub/Sub. That path is built in production but not switched on; the live real-time path
+  is the shared-inbox Apps Script ping above.
+- **Three copies, not two.** Production measures the chain system draft -> operator-edited draft
+  -> client send (operator kept %, client kept %, client-added %). This repo compares one draft
+  with one send.
+- **Follow-ups.** The analysis here pairs first outreach only, as production's analysis does.
+  Production's per-send rule learning also pairs a follow-up with its follow-up draft.
 
 ## Results in production
 
@@ -119,7 +130,7 @@ Regenerate the fixtures with `python scripts/make_sample_data.py` (Faker, fixed 
 
 ## Stack
 
-- **Gmail API** (`users.watch`, history, messages) + **Google Cloud Pub/Sub** push for real-time send detection; nightly Outreach Ledger sweep over the Gmail API
+- **Gmail API** (messages) + a **Google Apps Script** ping from the shared inbox for real-time send detection; nightly Outreach Ledger sweep over the Gmail API. The repo's adapter also implements a `users.watch` + Google Cloud Pub/Sub path, which production has built but not switched on
 - **Claude Sonnet** (Anthropic API) to propose and judge writing rules
 - **Slack** Web API for per-send reports
 - **Supabase Postgres** in production; SQLite in this repo

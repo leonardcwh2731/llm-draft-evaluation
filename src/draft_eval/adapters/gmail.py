@@ -7,6 +7,9 @@ Nightly: the Outreach Ledger sweep lists SENT messages for a date window, catchi
 push that was missed.
 
 Reads GOOGLE_OAUTH_ACCESS_TOKEN and GMAIL_PUSH_TOPIC from the environment.
+
+In production the watch path is built but not switched on; real-time detection comes from a
+Google Apps Script in the shared inbox that pings each new message ID every minute.
 """
 from __future__ import annotations
 

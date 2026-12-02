@@ -4,7 +4,7 @@
 %%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     subgraph IN["Inputs"]
-      GW["Spot each<br/>send<br/>(Gmail)"] --> PS["Pass it on<br/>(Google<br/>Pub/Sub)"] --> WH["Receive<br/>the alert"]
+      GW["Send copied<br/>to shared<br/>inbox"] --> PS["Apps Script<br/>pings each<br/>minute"] --> WH["Read the<br/>message<br/>(Gmail)"]
       NL["Nightly<br/>catch-up<br/>sweep"] --> S
       WH --> S["The send:<br/>who, when,<br/>the text"]
       D["The draft:<br/>who, round,<br/>draft text"]
@@ -29,7 +29,7 @@ flowchart TD
 
 ## Data flow
 
-1. **Inputs.** Drafts (one or more per suggestion round) and sends (first outreach and follow-ups). In production these come from the suggestion log and the outreach ledger; here they are sample files in `data/sample/`.
+1. **Inputs.** Drafts (one or more per suggestion round) and sends (first outreach and follow-ups). In production these come from the suggestion log and the outreach ledger; here they are sample files in `data/sample/`. In production a send is spotted when the sender copies the shared inbox: a Google Apps Script there pings the system with each new message ID every minute, and a nightly sweep catches the rest. The Pub/Sub watch in this repo's Gmail adapter is built in production but not switched on.
 2. **Match send to its round.** For each sender and contact, the suggestion dates split time into rounds, each running until the next suggestion. The earliest first outreach in a round is that round's send. Its draft is the newest one from that round written before the send. Follow-ups never pair: they were not written from the draft.
 3. **Clean up both texts.** Link leftovers, quoted history, the signature block (the closing and name are kept) and extra spacing are removed from both sides.
 4. **Compare word by word.** Words kept = matched words out of the draft's words. Words added = unmatched words out of the send's words. A draft counts as used when enough of it is kept, and each pair is sorted into a rewrite class.
@@ -41,7 +41,7 @@ flowchart TD
 
 | Interface | Mock (default) | Real (optional) |
 |---|---|---|
-| Send detection | `FixtureSendSource` | `GmailSendSource` (`users.watch`, `history.list`, nightly sweep), `GOOGLE_OAUTH_ACCESS_TOKEN`, `GMAIL_PUSH_TOPIC` |
+| Send detection | `FixtureSendSource` | `GmailSendSource` (`users.watch`, `history.list`, nightly sweep), `GOOGLE_OAUTH_ACCESS_TOKEN`, `GMAIL_PUSH_TOPIC`. Production's live path is the shared-inbox Apps Script ping instead of the watch |
 | `RuleProposer.propose(draft, sent, rules)` | `MockProposer`: detects greeting, sign-off, em dash, length and renamed-company edits | `ClaudeProposer` (Claude Sonnet), `ANTHROPIC_API_KEY` |
 | `RuleJudge.judge(rule, past_send)` | `MockJudge`: checks the rule's feature on the past send | `ClaudeJudge` (Claude Sonnet) |
 | Send report | `ConsoleReporter` | `SlackReporter` (`chat.postMessage`), `SLACK_BOT_TOKEN`, `SLACK_CHANNEL_ID` |

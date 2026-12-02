@@ -12,9 +12,9 @@ A tolerance band made an improving measure read "stalling" next to a green arrow
 With two measures up and two down, the overall verdict was always "stalling". A tie is now progressing when every stalling measure is still inside its KPI.
 
 ## 2026-10-14: Learn from real sends, but only after a bias check
-Rules were proposed from a single send. Each candidate is now checked against the sender's last 10–20 sends, the code counts the verdicts, contact-specific edits are never generalised, and at most two rules change per email. Every change is logged and revertible.
+Added rule learning from each real send. Learning from one email alone would overfit, so each candidate is checked against the sender's last 10–20 sends, the code counts the verdicts, contact-specific edits are never generalised, and at most two rules change per email. Every change is logged and revertible.
 
-## 2026-10-13: Strip plain-text link artifacts
+## 2026-10-14: Strip plain-text link artifacts
 Plain-text email renders links as `anchor <https://...>`. The diff read those URLs as new copy and proposed a rule about raw links. They are now removed before comparing.
 
 ## 2026-09-15: Separate denominators for removed and added
