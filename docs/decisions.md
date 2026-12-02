@@ -20,7 +20,7 @@
 
 **Decision.** Month to date vs the same days last month. Better by any amount is progressing; level or worse is stalling. Overall is the majority; a tie is progressing only if every stalling measure is still inside its KPI.
 
-**Why.** A tolerance band (for example ±5 points) produced verdicts that disagreed with the visible arrow: a measure that improved read "stalling". Two words and no band are easy to trust.
+**Why.** A tolerance band produced verdicts that disagreed with the visible arrow: a measure that improved read "stalling". Two words and no band are easy to trust.
 
 **Trade-off.** Small samples can flip a verdict. The counts are shown next to the verdict so the reader can judge.
 
