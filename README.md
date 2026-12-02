@@ -21,21 +21,21 @@ You can't improve AI-written outreach you don't measure. "The client sent it" do
 ```mermaid
 flowchart LR
     G[Gmail API<br/>users.watch on SENT] --> PS[Google Cloud Pub/Sub] --> W[Webhook]
-    NL[Nightly Outreach Ledger<br/>Gmail API sweep] --> S
+    NL["Nightly Outreach<br/>Ledger<br/>Gmail API sweep"] --> S
     W --> S[Real sends]
     D[AI drafts<br/>per suggestion round] --> P[Round pairing]
     S --> P
     P --> N[Normalise text]
-    N --> M[Per-pair metrics<br/>kept % / added % / class]
+    N --> M["Per-pair metrics<br/>kept % / added % /<br/>class"]
     S --> T[Time to send<br/>gap within a sitting]
     M --> A[Period aggregates]
     T --> A
-    A --> V[Month-to-date verdict<br/>progressing / stalling]
+    A --> V["Month-to-date<br/>verdict<br/>progressing /<br/>stalling"]
     M --> SL[Send report<br/>to Slack]
-    M --> L[Claude Sonnet proposes<br/>candidate rules]
+    M --> L["Claude Sonnet<br/>proposes<br/>candidate rules"]
     L --> B{Bias check<br/>last 10-20 sends}
-    B -- passes --> R[(Rule store + change log<br/>Supabase Postgres in prod, SQLite here)]
-    B -- fails --> X[Rejected, with reason]
+    B -- passes --> R[("Rule store + change<br/>log<br/>Supabase Postgres in<br/>prod, SQLite here")]
+    B -- fails --> X["Rejected, with<br/>reason"]
     R -. revert .-> R
 ```
 

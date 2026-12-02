@@ -3,26 +3,26 @@
 ```mermaid
 flowchart TD
     subgraph Inputs
-      GW[Gmail API users.watch SENT] --> PS[Google Cloud Pub/Sub push] --> WH[Webhook<br/>adapters/gmail.py]
-      NL[Nightly Outreach Ledger sweep<br/>Gmail API] --> S
-      WH --> S[Send<br/>sender, contact, sent_at, stage, body]
-      D[Draft<br/>sender, contact, round_date, drafted_at, body]
+      GW["Gmail API<br/>users.watch SENT"] --> PS["Google Cloud Pub/Sub<br/>push"] --> WH[Webhook<br/>adapters/gmail.py]
+      NL["Nightly Outreach<br/>Ledger sweep<br/>Gmail API"] --> S
+      WH --> S["Send<br/>sender, contact,<br/>sent_at, stage, body"]
+      D["Draft<br/>sender, contact,<br/>round_date,<br/>drafted_at, body"]
     end
     D --> PR[pairing.pair_sends]
     S --> PR
-    PR --> PAIR[Pair<br/>send + its round's draft]
-    PAIR --> NM[normalize.written_copy]
+    PR --> PAIR["Pair<br/>send + its round's<br/>draft"]
+    PAIR --> NM["normalize.written_copy"]
     NM --> MT[metrics.compare]
-    S --> TM[timing.compose_seconds]
-    MT --> AG[aggregate.window_stats]
+    S --> TM["timing.compose_seconds"]
+    MT --> AG["aggregate.window_stats"]
     TM --> AG
-    AG --> MTD[aggregate.mtd_progress]
+    AG --> MTD["aggregate.mtd_progress"]
     MT --> SR[Slack send report<br/>adapters/slack.py]
-    PAIR --> LP[Claude Sonnet RuleProposer<br/>adapters/anthropic_claude.py]
-    LP --> BC[learning.count_verdicts<br/>llm.RuleJudge per past send]
+    PAIR --> LP["Claude Sonnet<br/>RuleProposer<br/>adapters/anthropic_claude.py"]
+    LP --> BC["learning.count_verdicts<br/>llm.RuleJudge per<br/>past send"]
     BC --> DC[learning.decide]
     DC --> AP[learning.apply_rules]
-    AP --> ST[(store.RuleStore<br/>Supabase Postgres in prod, SQLite here)]
+    AP --> ST[("store.RuleStore<br/>Supabase Postgres in<br/>prod, SQLite here")]
 ```
 
 ## Data flow
